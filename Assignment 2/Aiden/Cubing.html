@@ -1,97 +1,162 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<title>Cubing</title>
+    <meta charset="UTF-8">
+    <title>Cubing</title>
 
-<style>
-table, th, td {
-    border: 1px solid black;
-    border-collapse: collapse;
-    padding: 5px;
-}
+    <style>
+        table,
+        th,
+        td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 5px;
+        }
 
-input {
-    margin: 3px;
-}
-</style>
+        input {
+            margin: 3px;
+        }
+    </style>
 </head>
 
 <body>
 
-<nav>
-    <a href="Aiden.html">Go back</a>
-</nav>
+    <nav>
+        <a href="Aiden.html">Go back</a>
+    </nav>
 
-<h1>Cubing</h1>
-<p>Some description on cubing that I like.</p>
+    <h1>Cubing</h1>
+    <p>
+        Cubing is the practice of solving Rubik's Cubes and other twisty puzzles.
+        While some cubers focus on speed, competing to solve the classic 3×3 cube
+        in under 10 seconds, I prefer exploring a wide variety of twisty puzzles.
+        I enjoy discovering the unique shapes, movement, and solving techniques of
+        each cube, as every puzzle presents its own exciting challenge. Whether it's
+        a simple 2×2 or a complex shapeshifting puzzle, there's always something new
+        to learn and solve.
+    </p>
 
-<table>
-    <caption>Here are the cubes that I own</caption>
-    <tbody id="cubeTableBody"></tbody>
-</table>
+    <hr><!-- ################################################################################ -->
 
-<br>
+    <h2>📊 Collection Statistics</h2>
 
-<h2>Add a Cube</h2>
+    <div id="statistics">
+        <p>📦 <strong>Cubes in Collection:</strong> <span id="cubeCount">0</span></p>
+        <p>🧩 <strong>Hardest Puzzle:</strong> Puppet 1 & Puppet 2</p>
+        <p>😄 <strong>Most Fun:</strong> Skewb</p>
+        <p>❤️ <strong>Favourite Cube:</strong> Square-1</p>
+        <p>
+            🎯 <strong>Collection Goal:</strong>
+            <span id="goalText">0 / 100</span>
+        </p>
+        <progress id="goalProgress" value="0" max="100"></progress>
+        <p id="goalPercentage">0%</p>
+    </div>
 
-<form id="cubeForm">
-    Image URL:
-    <input type="text" id="image"><br>
-    Cube Name:
-    <input type="text" id="name"><br>
-    Description:
-    <input type="text" id="description"><br>
-    Fun Rating:
-    <input type="number" id="fun" min="1" max="5"><br>
-    Complexity Rating:
-    <input type="number" id="complexity" min="1" max="5"><br>
-    Coolness Rating:
-    <input type="number" id="coolness" min="1" max="5"><br><br>
-    <button type="submit">Add Cube</button>
-</form>
+    <hr><!-- ################################################################################ -->
 
-<script>
+    <h2>Did You Know?</h2>
+    <ul>
+        <li>The Rubik's Cube has over <strong>43 quintillion</strong> possible combinations.</li>
+        <li>Ernő Rubik invented the Rubik's Cube in <strong>1974</strong>.</li>
+        <li>The World Cube Association (WCA) organizes official cubing competitions around the world.</li>
+        <li>There are 17 official WCA events, including the 3×3 Cube, Pyraminx, Megaminx, Skewb, and Square-1.</li>
+        <li>Not every twisty puzzle is a cube—some are pyramids, dodecahedrons, or other unique shapes.</li>
+    </ul>
 
-const cubes = [
-    {
-        image: "../Pictures/Aiden/Cubes/2x2.jpg",
-        name: "Rubik's 2x2",
-        description: "Simplest cube, the predecessor of the famous 3x3",
-        fun: 3,
-        complexity: 2,
-        coolness: 1
-    },
-    {
-        image: "../Pictures/Aiden/Cubes/3x3.jpg",
-        name: "Rubik's 3x3",
-        description: "The classic Rubik's Cube",
-        fun: 3,
-        complexity: 2,
-        coolness: 1
-    }
-];
+    <hr><!-- ################################################################################ -->
 
-const tbody = document.getElementById("cubeTableBody");
-const form = document.getElementById("cubeForm");
+    <table>
+        <caption>Here are the cubes that I own</caption>
+        <tbody id="cubeTableBody"></tbody>
+    </table>
 
-function stars(num) {
-    let output = "";
+    <br>
 
-    for (let i = 0; i < num; i++) {
-        output += '<img src="../Pictures/Aiden/star.png" height="20">';
-    }
+    <h2>Add a Cube</h2>
 
-    return output;
-}
+    <form id="cubeForm">
+        Image URL:
+        <input type="text" id="image"><br>
+        Cube Name:
+        <input type="text" id="name"><br>
+        Description:
+        <input type="text" id="description"><br>
+        Fun Rating:
+        <input type="number" id="fun" min="1" max="5"><br>
+        Complexity Rating:
+        <input type="number" id="complexity" min="1" max="5"><br>
+        Coolness Rating:
+        <input type="number" id="coolness" min="1" max="5"><br><br>
+        <button type="submit">Add Cube</button>
+    </form>
 
-function displayTable() {
+    <script>
 
-    tbody.innerHTML = "";
+        const cubes = [
+            {
+                image: "../Pictures/Aiden/Cubes/2x2.jpg",
+                name: "Rubik's 2x2",
+                description: "Simplest cube, the predecessor of the famous 3x3",
+                fun: 3,
+                complexity: 2,
+                coolness: 1
+            },
+            {
+                image: "../Pictures/Aiden/Cubes/3x3.jpg",
+                name: "Rubik's 3x3",
+                description: "The classic Rubik's Cube",
+                fun: 3,
+                complexity: 2,
+                coolness: 1
+            },
+            {
+                complexity: 3,
+                coolness: 1,
+                description: "Slightly harder cube compared to the regular 3x3. Has parity which is annoying to solve",
+                fun: 3,
+                image: "../Pictures/Aiden/Cubes/4x4.jpg",
+                name: "Rubik's 4x4"
+            }
+        ];
 
-    for (let cube of cubes) {
+        const collectionGoal = 100;
+        const tbody = document.getElementById("cubeTableBody");
+        const form = document.getElementById("cubeForm");
 
-        tbody.innerHTML += `
+        function stars(num) {
+            let output = "";
+
+            for (let i = 0; i < num; i++) {
+                output += '<img src="../Pictures/Aiden/star.png" height="20">';
+            }
+
+            return output;
+        }
+
+        function updateStatistics() {
+            let count = cubes.length;
+            // Update cube count
+            document.getElementById("cubeCount").textContent = count;
+            // Update progress text
+            document.getElementById("goalText").textContent =
+                `${count} / ${collectionGoal}`;
+            // Update progress bar
+            document.getElementById("goalProgress").value = count;
+            // Calculate percentage
+            let percentage = Math.round((count / collectionGoal) * 100);
+            document.getElementById("goalPercentage").textContent =
+                `${percentage}% Complete`;
+        }
+
+        function displayTable() {
+
+            tbody.innerHTML = "";
+
+            for (let cube of cubes) {
+
+                tbody.innerHTML += `
             <tr>
                 <td rowspan="3">
                     <img src="${cube.image}" height="150">
@@ -116,32 +181,33 @@ function displayTable() {
                 <td>${stars(cube.coolness)}</td>
             </tr>
         `;
-    }
+            }
 
-}
+        }
+        displayTable();
+        updateStatistics();
 
-displayTable();
+        form.addEventListener("submit", function (event) {
 
-form.addEventListener("submit", function(event){
+            event.preventDefault();
 
-    event.preventDefault();
+            cubes.push({
+                image: document.getElementById("image").value,
+                name: document.getElementById("name").value,
+                description: document.getElementById("description").value,
+                fun: Number(document.getElementById("fun").value),
+                complexity: Number(document.getElementById("complexity").value),
+                coolness: Number(document.getElementById("coolness").value)
+            });
+            displayTable();
+            updateStatistics();
 
-    cubes.push({
-        image: document.getElementById("image").value,
-        name: document.getElementById("name").value,
-        description: document.getElementById("description").value,
-        fun: Number(document.getElementById("fun").value),
-        complexity: Number(document.getElementById("complexity").value),
-        coolness: Number(document.getElementById("coolness").value)
-    });
+            form.reset();
 
-    displayTable();
+        });
 
-    form.reset();
-
-});
-
-</script>
+    </script>
 
 </body>
+
 </html>
