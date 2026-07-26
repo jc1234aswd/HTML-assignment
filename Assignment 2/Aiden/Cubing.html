@@ -1,47 +1,147 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <title>Cubing</title>
-</head>
+<meta charset="UTF-8">
+<title>Cubing</title>
+
 <style>
-    table,
-    th,
-    td {
-        border: 1px solid black;
-    }
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 5px;
+}
+
+input {
+    margin: 3px;
+}
 </style>
+</head>
 
 <body>
-    <nav>
-        <a href="Aiden.html">Go back</a>
-    </nav>
-    <h1>Cubing</h1>
-    <p>Some description on cubing that i like</p>
-    <table id = "table">
-        <caption>Here are the cubes that I own</caption>
 
-        <tr>
-            <td rowspan="3"><img src = "../Pictures\Aiden\Cubes\2x2.jpg" height="150px"></td>
-            <td rowspan="3">Rubik's 2x2</td>
-            <td rowspan="3">Simplest cube, the predecessor of the famous 3x3</td>
-            <td>fun</td>
-            <td><img src = "../Pictures\Aiden\star.png" height="20px"><img src = "../Pictures\Aiden\star.png" height="20px"><img src = "../Pictures\Aiden\star.png" height="20px"></td>
-        </tr>
-        <tr><td>complexity</td><td><img src = "../Pictures\Aiden\star.png" height="20px"><img src = "../Pictures\Aiden\star.png" height="20px"></td></tr>
-        <tr><td>coolness</td><td><img src = "../Pictures\Aiden\star.png" height="20px"></td>
-        </tr>
+<nav>
+    <a href="Aiden.html">Go back</a>
+</nav>
 
-        <tr>
-            <td rowspan="3"><img src = "../Pictures\Aiden\Cubes\3x3.jpg" height="150px"></td>
-            <td rowspan="3">Rubik's 3x3</td>
-            <td rowspan="3">Simplest cube, the predecessor of the famous 3x3</td>
-            <td>fun</td>
-            <td><img src = "../Pictures\Aiden\star.png" height="20px"><img src = "../Pictures\Aiden\star.png" height="20px"><img src = "../Pictures\Aiden\star.png" height="20px"></td>
-        </tr>
-        <tr><td>complexity</td><td><img src = "../Pictures\Aiden\star.png" height="20px"><img src = "../Pictures\Aiden\star.png" height="20px"></td></tr>
-        <tr><td>coolness</td><td><img src = "../Pictures\Aiden\star.png" height="20px"></td>
-        </tr>
-    </table>
+<h1>Cubing</h1>
+<p>Some description on cubing that I like.</p>
+
+<table>
+    <caption>Here are the cubes that I own</caption>
+    <tbody id="cubeTableBody"></tbody>
+</table>
+
+<br>
+
+<h2>Add a Cube</h2>
+
+<form id="cubeForm">
+    Image URL:
+    <input type="text" id="image"><br>
+    Cube Name:
+    <input type="text" id="name"><br>
+    Description:
+    <input type="text" id="description"><br>
+    Fun Rating:
+    <input type="number" id="fun" min="1" max="5"><br>
+    Complexity Rating:
+    <input type="number" id="complexity" min="1" max="5"><br>
+    Coolness Rating:
+    <input type="number" id="coolness" min="1" max="5"><br><br>
+    <button type="submit">Add Cube</button>
+</form>
+
+<script>
+
+const cubes = [
+    {
+        image: "../Pictures/Aiden/Cubes/2x2.jpg",
+        name: "Rubik's 2x2",
+        description: "Simplest cube, the predecessor of the famous 3x3",
+        fun: 3,
+        complexity: 2,
+        coolness: 1
+    },
+    {
+        image: "../Pictures/Aiden/Cubes/3x3.jpg",
+        name: "Rubik's 3x3",
+        description: "The classic Rubik's Cube",
+        fun: 3,
+        complexity: 2,
+        coolness: 1
+    }
+];
+
+const tbody = document.getElementById("cubeTableBody");
+const form = document.getElementById("cubeForm");
+
+function stars(num) {
+    let output = "";
+
+    for (let i = 0; i < num; i++) {
+        output += '<img src="../Pictures/Aiden/star.png" height="20">';
+    }
+
+    return output;
+}
+
+function displayTable() {
+
+    tbody.innerHTML = "";
+
+    for (let cube of cubes) {
+
+        tbody.innerHTML += `
+            <tr>
+                <td rowspan="3">
+                    <img src="${cube.image}" height="150">
+                </td>
+
+                <td rowspan="3">${cube.name}</td>
+
+                <td rowspan="3">${cube.description}</td>
+
+                <td>Fun</td>
+
+                <td>${stars(cube.fun)}</td>
+            </tr>
+
+            <tr>
+                <td>Complexity</td>
+                <td>${stars(cube.complexity)}</td>
+            </tr>
+
+            <tr>
+                <td>Coolness</td>
+                <td>${stars(cube.coolness)}</td>
+            </tr>
+        `;
+    }
+
+}
+
+displayTable();
+
+form.addEventListener("submit", function(event){
+
+    event.preventDefault();
+
+    cubes.push({
+        image: document.getElementById("image").value,
+        name: document.getElementById("name").value,
+        description: document.getElementById("description").value,
+        fun: Number(document.getElementById("fun").value),
+        complexity: Number(document.getElementById("complexity").value),
+        coolness: Number(document.getElementById("coolness").value)
+    });
+
+    displayTable();
+
+    form.reset();
+
+});
+
+</script>
+
 </body>
+</html>
