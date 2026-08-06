@@ -1,3 +1,5 @@
+// psuedo version of Google Adsense 
+
 // Check if ads have been permanently removed, returns true if yes
 let adsRemoved = sessionStorage.getItem("adsRemoved") === "true";
 
