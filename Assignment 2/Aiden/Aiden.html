@@ -1,31 +1,108 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
-    <meta charset="UTF-8" />
-    <title>Aiden</title>
-</head>
-<style>
-    .gridlist{
-        display: grid;
-          grid-template-columns: 1fr 1fr;
-          grid-row-gap: 2vh;
-          column-gap: 2px;
-          list-style: none;
-    }
-</style>
-<body>
-    <nav>
-        <a href="../Homepage.html">Go back</a>
-    </nav>
-    <h2>My hobbies:</h2>
-    <nav>
-        <ul class="gridlist">
-            <li><a href="Cubing.html">Cubing<br><img src="Pictures\blank.png" alt="picture of a Rubik's cube"></a></li>
-            <li><a href="Music.html">Music<br><img src="Pictures\blank.png" alt="picture of a guitar"></a></li>
-            <li><a href="Anime.html">Anime<br><img src="Pictures\blank.png" alt="picture of an anime"></a></li>
-            <li><a href="#">Manga<br><img src="Pictures\blank.png" alt="picture of a manga"></a></li>
-        </ul>
-    </nav>
+<nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="../Homepage.html">
+            🎨 Our Hobbies
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="../Homepage.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Aiden</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="jc/jc.html">Ji Cheung</a>
+                </li>
+                <li class="nav-item">
+                    <button id="darkModeToggle" class="dark-mode-btn">
+                        🌙 Dark Mode
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
 
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Aiden | My Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../navbar.css">
+    <link rel="stylesheet" href="Aiden.css">
+    <link rel="stylesheet" href="../darkmode.css">
+</head>
+
+<body>
+    <div class="container hero">
+
+        <h2>👋 Hello! I'm Aiden</h2>
+
+        <p>
+            Welcome to my hobby portfolio!
+            This website showcases some of the hobbies I enjoy,
+            including cubing, music, anime and manga.
+        </p>
+
+    </div>
+
+
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3 hobby-column">
+                <div class="hobby-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmIc6Gq7PJ8VAB9p82IbKYJOJVRD9X6FxhtpjQQdxlZw&s=10" class="card-img-top" alt="3x3 Rubik's Cube">
+                    <div class="card-body">
+                        <h5 class="card-title">🎲 Cubing</h5>
+                        <p class="card-text">
+                            My cube collection, favourite puzzles and personal bests.
+                        </p>
+                        <a href="Cubing.html" class="visit-btn"> Visit → </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 hobby-column">
+                <div class="hobby-card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKxA3QuTYDDNxm6c1UvVuBirWqoge-WEw_tCjThtAAlw&s" class="card-img-top" alt="Music">
+                    <div class="card-body">
+                        <h5 class="card-title"> 🎵 Music </h5>
+                        <p class="card-text"> Instruments I play, favourite artists and Spotify playlists. </p> <a
+                            href="Music.html" class="visit-btn"> Visit → </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 hobby-column">
+                <div class="hobby-card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc4If-xrEsIhej94VwBUCtLLtcG3UiftxRN_H0MHhaeg&s=10" class="card-img-top" alt="Anime">
+                    <div class="card-body">
+                        <h5 class="card-title"> 🎌 Anime </h5>
+                        <p class="card-text"> Favourite series, genres and characters. </p> <a href="Anime.html"
+                            class="visit-btn"> Visit → </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 hobby-column">
+                <div class="hobby-card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1RVDt9O6K-rtTUjnbOeLDIpQeO00LWP6PHp9YL4MVw&s=10" class="card-img-top" alt="Manga">
+                    <div class="card-body">
+                        <h5 class="card-title"> 📚 Manga </h5>
+                        <p class="card-text"> Favourite manga, reading progress and recommendations. </p> <a
+                            href="Manga.html" class="visit-btn"> Visit → </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        © 2026 Aiden | Personal Portfolio
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../darkmode.js"></script>
 </body>
+</html>
