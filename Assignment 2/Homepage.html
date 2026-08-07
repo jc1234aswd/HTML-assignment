@@ -2,55 +2,86 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8" />
-    <title>Assignment 2 </title>
+    <meta charset="UTF-8">
+    <title>Assignment 2</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Homepage.css">
 </head>
-<style>
-    nav {
-        text-align: center;
-    }
-
-    .li {
-        text-align: center;
-        display: inline-block;
-        margin-right: 15vh;
-    }
-
-    header {
-        text-align: center;
-        background-color: rgb(163, 240, 163);
-        color: black;
-    }
-
-    #aiden1 {
-        height: 30vh;
-    }
-</style>
 
 <body>
-    <header>
-        <h1>put some big thing here</h1>
+    <header class="py-5 text-center">
+        <h1 class="display-3 fw-bold">
+            Our Hobbies
+        </h1>
+        <p class="lead text-muted">
+            Explore our interests and learn more about what we enjoy doing in our free time.
+        </p>
     </header>
-    <nav>
-        <ul>
-            <li class="li"><a href="jc/jc.html"><img src="#" alt="Photo of Ji Cheung"><br>Ji Cheung</a></li>
-            <li class="li"><a href="Aiden\Aiden.html"><img src="Pictures\Aiden_pic1.jpeg" alt="Photo of Aiden"id="aiden1"><br>aiden</a></li>
-        </ul>
-    </nav>
-    <hr>
-    <p>things we enjoy:</p>
-    <ul>
-        <li>
-            <p>battle cats</p>
-            <p>A game about cats, waifus, ninjas robots and eldritch horrors defeating animals, monsters and god.</p>
-            <img src="Pictures\battle cats.jpg" alt="Logo of battle cats">
-        </li>
-        <li>
-            <p>Mlbb</p>
-            <p>A 5v5 game where players choose unique characters called "Heroes" and work with their team to battle
-                across three lanes, defeat neutral monsters in the jungle, and destroy the enemy's main base to win</p>
-            <img src="Pictures\mlbb.jpg" alt="Logo of mlbb">
 
-        </li>
-    </ul>
+    <section class="text-center mb-5">
+        <h2>About This Website</h2>
+        <p class="text-muted">
+            This portfolio showcases the hobbies of both group members.
+            Click on a profile below to explore each person's interests.
+        </p>
+    </section>
+
+    <div class="container py-5">
+        <div class="row justify-content-center g-4">
+
+            <!-- ===================== AIDEN ===================== -->
+
+            <div class="col-md-6 d-flex justify-content-center">
+                <a href="Aiden/Aiden.html" class="text-decoration-none">
+                    <div class="hobby-card">
+                        <div class="image-panel">
+                            <img src="Pictures/Aiden/waddle_dee.jpeg" class="card-image" alt="Aiden">
+                            <h2 class="profile-name fw-bold">
+                                Aiden
+                            </h2>
+                        </div>
+                        <div class="info-panel text-center">
+                            <div class="p-4">
+                                <p class="text-muted mb-4">
+                                    Cubing • Music • Anime • Manga
+                                </p>
+                            </div>
+                            <div class="portfolio-btn">
+                                View Portfolio →
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- ===================== JC ===================== -->
+
+            <div class="col-md-6 d-flex justify-content-center">
+                <a href="jc/jc.html" class="text-decoration-none">
+                    <div class="hobby-card">
+                        <div class="image-panel">
+                            <img src="Pictures/JC/chess.png" class="card-image" alt="Ji Cheung">
+                            <h2 class="profile-name fw-bold">
+                                Ji Cheung
+                            </h2>
+                        </div>
+                        <div class="info-panel text-center">
+                            <div class="p-4">
+
+                                <p class="text-muted mb-4">
+                                    Chess • Hiking • Minecraft
+                                </p>
+                            </div>
+                            <div class="portfolio-btn">
+                                View Portfolio →
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
 </body>
+
+</html>
