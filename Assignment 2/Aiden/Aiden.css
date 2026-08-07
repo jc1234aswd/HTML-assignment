@@ -1,0 +1,175 @@
+:root {
+    --background: #f8f9fa;
+    --card-background: white;
+    --text: #212529;
+    --muted-text: #6c757d;
+    --shadow: 0 .5rem 1rem rgba(0, 0, 0, .15);
+    --hover-shadow: 0 1rem 2rem rgba(0, 0, 0, .25);
+    --gradient: linear-gradient(to right, #ff7e5f, #feb47b);
+    --radius: 20px;
+}
+
+/* ========================= */
+/* BODY */
+/* ========================= */
+body {
+    background: var(--background);
+    color: var(--text);
+    transition: background .3s ease, color .3s ease;
+}
+
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
+body.dark-mode {
+    --background: #121212;
+    --card-background: #1e1e1e;
+    --text: #f5f5f5;
+    --muted-text: #b0b0b0;
+}
+
+body.dark-mode .text-muted {
+    color: var(--muted-text) !important;
+}
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+.hero {
+    padding: 80px 0 60px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-weight: bold;
+    font-size: 2.5rem;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 15px auto 0;
+    font-size: 1.15rem;
+    color: var(--muted-text);
+}
+
+/* ========================= */
+/* HOBBY CARDS */
+/* ========================= */
+.hobby-card {
+    height: 100%;
+    overflow: hidden;
+    border: none;
+    border-radius: var(--radius);
+    background: var(--card-background);
+    color: var(--text);
+    box-shadow: var(--shadow);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.hobby-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--hover-shadow);
+}
+
+/* ========================= */
+/* CARD IMAGE */
+/* ========================= */
+.hobby-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+
+    display: block;
+
+    transition: transform .4s ease, opacity .4s ease;
+}
+
+.hobby-card:hover img {
+    transform: scale(1.05);
+}
+
+/* ========================= */
+/* CARD BODY */
+/* ========================= */
+.hobby-card .card-body {
+    padding: 25px;
+}
+
+.card-title {
+    font-weight: bold;
+    color: var(--text);
+}
+
+.card-text {
+    color: var(--muted-text);
+}
+
+/* ========================= */
+/* VISIT BUTTON */
+/* ========================= */
+.visit-btn {
+    display: inline-block;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 50px;
+    background: var(--gradient);
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, .15);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.visit-btn:hover {
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .2);
+}
+
+/* ========================= */
+/* CARD ENTRANCE ANIMATION */
+/* ========================= */
+@keyframes cardEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(50px) scale(.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.hobby-card {
+    opacity: 0;
+    animation: cardEntrance .7s ease-out forwards;
+}
+
+.hobby-column:nth-child(1) .hobby-card {
+    animation-delay: .1s;
+}
+
+.hobby-column:nth-child(2) .hobby-card {
+    animation-delay: .2s;
+}
+
+.hobby-column:nth-child(3) .hobby-card {
+    animation-delay: .3s;
+}
+
+.hobby-column:nth-child(4) .hobby-card {
+    animation-delay: .4s;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+footer {
+    text-align: center;
+    margin-top: 70px;
+    padding: 25px;
+    color: var(--muted-text);
+}
+
