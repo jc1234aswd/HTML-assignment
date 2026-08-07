@@ -2,59 +2,111 @@
 /* NAVBAR */
 /* ========================= */
 
-.custom-navbar{
-    background: rgba(255,255,255,.85);
+.custom-navbar {
+    background: rgba(255, 255, 255, .85);
     backdrop-filter: blur(12px);
-    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
 }
 
-.navbar-brand{
-    font-size:1.4rem;
-    color:#ff7e5f !important;
+.navbar-brand {
+    font-size: 1.4rem;
+    color: #ff7e5f !important;
 }
 
-.nav-link{
-    font-weight:600;
-    margin-left:18px;
-    color:var(--text) !important;
-    transition:.3s;
-    position:relative;
+.nav-link {
+    font-weight: 600;
+    margin-left: 18px;
+    color: var(--text) !important;
+    transition: .3s;
+    position: relative;
 }
 
-.nav-link:hover{
-    color:#ff7e5f !important;
+.nav-link:hover {
+    color: #ff7e5f !important;
 }
 
-.nav-link::after{
-    content:"";
-    position:absolute;
-    left:0;
-    bottom:0;
-    width:0%;
-    height:3px;
-    background:#ff7e5f;
-    transition:.3s;
-    border-radius:5px;
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 3px;
+    background: #ff7e5f;
+    transition: .3s;
+    border-radius: 5px;
+    border: none !important;
+    transform: none !important;
 }
 
 .nav-link:hover::after,
-.nav-link.active::after{
-    width:100%;
+.nav-link.active::after,
+.dropdown:hover>.nav-link::after {
+    width: 100%;
 }
 
 /* ========================= */
 /* HERO */
 /* ========================= */
 
-.hero-section{
-    padding-top:90px;
-    padding-bottom:60px;
+.hero-section {
+    padding-top: 90px;
+    padding-bottom: 60px;
 }
 
+/* ========================= */
+/* DROPDOWN MENU */
+/* ========================= */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-toggle::after {
+    border: none !important;
+    display: block !important;
+}
+
+.dropdown-content {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: var(--card-background);
+    min-width: 160px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: all 0.3s;
+    pointer-events: none;
+    border-radius: 0.5rem;
+}
+
+.dropdown:hover .dropdown-content {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.dropdown-content a {
+    color: var(--text);
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    color: #ff7e5f !important;
+    background: var(--hover-background);
+}
+
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
 body.dark-mode .custom-navbar {
     background: rgba(25, 25, 25, .85);
     box-shadow: 0 5px 15px rgba(0, 0, 0, .3);
 }
+
 .dark-mode-btn {
     border: none;
     border-radius: 50px;
