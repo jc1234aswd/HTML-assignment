@@ -1,0 +1,161 @@
+:root {
+            --card-height: 300px;
+            --card-width: 350px;
+            --radius: 20px;
+            --shadow: 0 .5rem 1rem rgba(0, 0, 0, .2);
+            --hover-shadow: 0 1rem 2rem rgba(0, 0, 0, .3);
+            --transition: .65s cubic-bezier(.22, 1, .36, 1);
+            --gradient: linear-gradient(to right, #ff7e5f, #feb47b);
+        }
+
+        body {
+            background: #f8f9fa;
+        }
+
+        /* ========================= */
+        /* CARD */
+        /* ========================= */
+
+        .hobby-card {
+            position: relative;
+            height: var(--card-height);
+            width: var(--card-width);
+            overflow: hidden;
+            border-radius: var(--radius);
+            background: white;
+            box-shadow: var(--shadow);
+            transition:
+                transform .35s,
+                box-shadow .35s;
+        }
+
+        .hobby-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--hover-shadow);
+        }
+
+        /* ========================= */
+        /* PROFILE NAME */
+        /* ========================= */
+        .profile-name {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, 20px);
+            padding: 10px 28px;
+            border-radius: 50px;
+            background: white;
+            border: 3px solid transparent;
+            background:
+                linear-gradient(white, white) padding-box,
+                linear-gradient(to right, #ff7e5f, #feb47b) border-box;
+            font-size: 1.3rem;
+            font-weight: bold;
+            white-space: nowrap;
+            opacity: 0;
+            z-index: 3;
+            transition: .5s ease;
+        }
+
+        .hobby-card:hover .profile-name {
+            opacity: 1;
+            transform: translate(-50%, -20px) scale(1.05);
+            box-shadow: 0 8px 20px rgba(255, 126, 95, .25);
+        }
+
+        /* ========================= */
+        /* IMAGE PANEL */
+        /* ========================= */
+
+        .image-panel {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 2;
+            transition: var(--transition);
+        }
+
+        /* Circle image */
+
+        .card-image {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, .25);
+            transition: var(--transition);
+        }
+
+        /* Hover animation */
+        .hobby-card:hover .image-panel {
+            transform: translateY(-70px);
+        }
+
+        .hobby-card:hover .card-image {
+            width: 150px;
+            height: 150px;
+            opacity: .45;
+        }
+
+        /* ========================= */
+        /* CONTENT PANEL */
+        /* ========================= */
+
+        .info-panel {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+            z-index: 1;
+        }
+
+        /* Hide everything initially */
+
+        .info-panel h2,
+        .info-panel hr,
+        .info-panel p,
+        .portfolio-btn {
+            opacity: 0;
+        }
+
+        /* Animate description */
+
+        .hobby-card:hover p {
+            opacity: 1;
+            transform: translateY(100px);
+            transition: .45s .40s;
+        }
+
+        /* Animate button */
+
+        .hobby-card:hover .portfolio-btn {
+            opacity: 1;
+            transform: translateY(50px);
+            transition: .45s .55s;
+        }
+
+        /* ========================= */
+        /* BUTTON */
+        /* ========================= */
+
+        .portfolio-btn {
+            margin-top: 25px;
+            width: 100%;
+            padding: 15px;
+            border-radius: 50px;
+            background: var(--gradient);
+            color: white;
+            font-weight: bold;
+            letter-spacing: .5px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+        }
+
+        .portfolio-btn:hover {
+            transform: scale(1.03);
+        }
