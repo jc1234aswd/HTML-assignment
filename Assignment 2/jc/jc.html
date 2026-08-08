@@ -1,30 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
-    <meta charset="UTF-8" />
-    <title>Ji Cheung</title>
-</head>
-<style>
-    .gridlist{
-        display: grid;
-          grid-template-columns: 1fr 1fr;
-          grid-row-gap: 2vh;
-          column-gap: 2px;
-          list-style: none;
-    }
-</style>
-<body>
-    <nav>
-        <a href="../Homepage.html">Go back</a>
-    </nav>
-    <h2>My hobbies:</h2>
-    <nav>
-        <ul class="gridlist">
-            <li><a href="chess.html">Chess<br><img src="..\Pictures\JC\Chess.png" alt="Chess"></a></li>
-            <li><a href="#">Running<br><img src="Pictures\blank.png" alt="Random guy running"></a></li>
-            <li><a href="#">Genshin<br><img src="Pictures\blank.png" alt="Ifa"></a></li>
-        </ul>
-    </nav>
+<nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="../Index.html">
+            🎨 Our Hobbies
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="../Index.html">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link active" href="#">Aiden</a>
+                    <div class="dropdown-content">
+                        <a href="Cubing.html">Cubing</a>
+                        <a href="Music.html">Music</a>
+                        <a href="Anime.html">Anime</a>
+                        <a href="Manga.html">Manga</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link" href="../jc/jc.html">Ji Cheung</a>
+                    <div class="dropdown-content">
+                        <a href="../jc/Chess.html">Chess</a>
+                        <a href="../jc/Hiking.html">Hiking</a>
+                        <a href="../jc/Minecraft.html">Minecraft</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <button id="darkModeToggle" class="dark-mode-btn">
+                        🌙 Dark Mode
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
 
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Aiden | My Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../navbar.css">
+    <link rel="stylesheet" href="../Aiden/Aiden.css">
+    <link rel="stylesheet" href="../darkmode.css">
+</head>
+
+<body>
+    <div class="container hero">
+
+        <h2>👋 Hello! I'm Ji Cheung</h2>
+
+        <p>
+            Welcome to my hobby portfolio!
+        </p>
+
+    </div>
+
+
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3 hobby-column">
+                <div class="hobby-card">
+                    <img src="../Pictures/JC/Chess.png" class="card-img-top" alt="Chess">
+                    <div class="card-body">
+                        <h5 class="card-title">Chess</h5>
+                        <p class="card-text">
+                            Chess
+                        </p>
+                        <a href="chess.html" class="visit-btn"> Visit → </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 hobby-column">
+                <div class="hobby-card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKxA3QuTYDDNxm6c1UvVuBirWqoge-WEw_tCjThtAAlw&s" class="card-img-top" alt="Music">
+                    <div class="card-body">
+                        <h5 class="card-title"> Minecraft </h5>
+                        <p class="card-text"> Minecraft </p> <a
+                            href="minecraft.html" class="visit-btn"> Visit → </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 hobby-column">
+                <div class="hobby-card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc4If-xrEsIhej94VwBUCtLLtcG3UiftxRN_H0MHhaeg&s=10" class="card-img-top" alt="Anime">
+                    <div class="card-body">
+                        <h5 class="card-title"> Hiking </h5>
+                        <p class="card-text"> Hiking </p> <a href="hiking.html"
+                            class="visit-btn"> Visit → </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3 hobby-column">
+                <div class="hobby-card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1RVDt9O6K-rtTUjnbOeLDIpQeO00LWP6PHp9YL4MVw&s=10" class="card-img-top" alt="Manga">
+                    <div class="card-body">
+                        <h5 class="card-title"> Placeholder </h5>
+                        <p class="card-text"> Placeholder </p> <a
+                            href="#" class="visit-btn"> Visit → </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        © 2026 Ji Cheung | Personal Portfolio
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../darkmode.js"></script>
 </body>
