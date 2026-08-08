@@ -75,7 +75,7 @@
     min-width: 160px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     opacity: 0;
-    transform: translateY(-10px);
+    transform: translateY(10px);
     transition: all 0.3s;
     pointer-events: none;
     border-radius: 0.5rem;
