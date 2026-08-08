@@ -209,4 +209,11 @@ body.dark-mode .text-muted {
 
 .portfolio-btn:hover {
     transform: scale(1.03);
-}    
+}
+
+footer {
+    text-align: center;
+    margin-top: 70px;
+    padding: 25px;
+    color: var(--muted-text);
+}
