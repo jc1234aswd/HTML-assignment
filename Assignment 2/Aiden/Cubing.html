@@ -1,100 +1,302 @@
 <!DOCTYPE html>
 <html lang="en">
 
+
+<nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="../Index.html">
+            🎨 Our Hobbies
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="../Index.html">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link active" href="Aiden.html">Aiden</a>
+                    <div class="dropdown-content">
+                        <a href="#">Cubing</a>
+                        <a href="Music.html">Music</a>
+                        <a href="Anime.html">Anime</a>
+                        <a href="Manga.html">Manga</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link" href="../jc/jc.html">Ji Cheung</a>
+                    <div class="dropdown-content">
+                        <a href="../jc/Chess.html">Chess</a>
+                        <a href="../jc/Hiking.html">Hiking</a>
+                        <a href="../jc/Minecraft.html">Minecraft</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <button id="darkModeToggle" class="dark-mode-btn">
+                        🌙 Dark Mode
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
 <head>
+
     <meta charset="UTF-8">
-    <title>Cubing</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <style>
-        table,
-        th,
-        td {
-            border: 1px solid black;
-            border-collapse: collapse;
-            padding: 5px;
-        }
+    <title>Aiden | Cubing</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../navbar.css">
+    <link rel="stylesheet" href="../darkmode.css">
+    <link rel="stylesheet" href="Cubing.css">
 
-        input {
-            margin: 3px;
-        }
-    </style>
 </head>
 
 <body>
+    <!-- ========================= -->
+    <!-- HERO -->
+    <!-- ========================= -->
 
-    <nav>
-        <a href="Aiden.html">Go back</a>
-    </nav>
-
-    <h1>Cubing</h1>
-    <p>
-        Cubing is the practice of solving Rubik's Cubes and other twisty puzzles.
-        While some cubers focus on speed, competing to solve the classic 3×3 cube
-        in under 10 seconds, I prefer exploring a wide variety of twisty puzzles.
-        I enjoy discovering the unique shapes, movement, and solving techniques of
-        each cube, as every puzzle presents its own exciting challenge. Whether it's
-        a simple 2×2 or a complex shapeshifting puzzle, there's always something new
-        to learn and solve.
-    </p>
-
-    <hr><!-- ################################################################################ -->
-
-    <h2>📊 Collection Statistics</h2>
-
-    <div id="statistics">
-        <p>📦 <strong>Cubes in Collection:</strong> <span id="cubeCount">0</span></p>
-        <p>🧩 <strong>Hardest Puzzle:</strong> Puppet 1 & Puppet 2</p>
-        <p>😄 <strong>Most Fun:</strong> Skewb</p>
-        <p>❤️ <strong>Favourite Cube:</strong> Square-1</p>
+    <header class="container hero text-center">
+        <h1>🧊 Cubing</h1>
         <p>
-            🎯 <strong>Collection Goal:</strong>
-            <span id="goalText">0 / 100</span>
+            Cubing is the practice of solving Rubik's Cubes and other twisty
+            puzzles. While some cubers focus on speed, competing to solve the
+            classic 3×3 cube in under 10 seconds, I prefer exploring a wide
+            variety of twisty puzzles.
         </p>
-        <progress id="goalProgress" value="0" max="100"></progress>
-        <p id="goalPercentage">0%</p>
-    </div>
+        <p>
+            I enjoy discovering the unique shapes, movement, and solving
+            techniques of each cube, as every puzzle presents its own exciting
+            challenge. Whether it's a simple 2×2 or a complex shapeshifting
+            puzzle, there's always something new to learn and solve.
+        </p>
+    </header>
 
-    <hr><!-- ################################################################################ -->
 
-    <h2>Did You Know?</h2>
-    <ul>
-        <li>The Rubik's Cube has over <strong>43 quintillion</strong> possible combinations.</li>
-        <li>Ernő Rubik invented the Rubik's Cube in <strong>1974</strong>.</li>
-        <li>The World Cube Association (WCA) organizes official cubing competitions around the world.</li>
-        <li>There are 17 official WCA events, including the 3×3 Cube, Pyraminx, Megaminx, Skewb, and Square-1.</li>
-        <li>Not every twisty puzzle is a cube—some are pyramids, dodecahedrons, or other unique shapes.</li>
-    </ul>
+    <!-- ========================= -->
+    <!-- COLLECTION STATISTICS -->
+    <!-- ========================= -->
 
-    <hr><!-- ################################################################################ -->
+    <section class="container mb-5">
 
-    <table>
-        <caption>Here are the cubes that I own</caption>
-        <tbody id="cubeTableBody"></tbody>
-    </table>
+        <div class="section-title">
+            <h2>📊 Collection Statistics</h2>
+        </div>
 
-    <br>
+        <div class="row g-4">
 
-    <h2>Add a Cube</h2>
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-icon">📦</div>
+                    <h3 id="cubeCount">0</h3>
+                    <p>Cubes in Collection</p>
+                </div>
+            </div>
 
-    <form id="cubeForm">
-        Image URL:
-        <input type="text" id="image"><br>
-        Cube Name:
-        <input type="text" id="name"><br>
-        Description:
-        <input type="text" id="description"><br>
-        Fun Rating:
-        <input type="number" id="fun" min="1" max="5"><br>
-        Complexity Rating:
-        <input type="number" id="complexity" min="1" max="5"><br>
-        Coolness Rating:
-        <input type="number" id="coolness" min="1" max="5"><br><br>
-        <button type="submit">Add Cube</button>
-    </form>
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-icon">🧩</div>
+                    <h5>Hardest Puzzle</h5>
+                    <p>Puppet 1 & Puppet 2</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-icon">😄</div>
+                    <h5>Most Fun</h5>
+                    <p>Skewb</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-icon">❤️</div>
+                    <h5>Favourite Cube</h5>
+                    <p>Square-1</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Collection Goal -->
+
+        <div class="goal-card mt-4">
+            <div class="d-flex justify-content-between align-items-center">
+                <h5>🎯 Collection Goal</h5>
+                <strong id="goalText">
+                    0 / 100
+                </strong>
+            </div>
+            <div class="progress mt-3">
+                <div id="goalProgress"
+                    class="progress-bar"
+                    role="progressbar"
+                    style="width: 0%">
+                </div>
+            </div>
+            <p id="goalPercentage" class="text-muted mt-2 mb-0">
+                0% Complete
+            </p>
+        </div>
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- DID YOU KNOW -->
+    <!-- ========================= -->
+    <section class="container mb-5">
+        <div class="info-card">
+            <h2>💡 Did You Know?</h2>
+            <ul>
+                <li>
+                    The Rubik's Cube has over
+                    <strong>43 quintillion</strong>
+                    possible combinations.
+                </li>
+                <li>
+                    Ernő Rubik invented the Rubik's Cube in
+                    <strong>1974</strong>.
+                </li>
+                <li>
+                    The World Cube Association (WCA) organizes official
+                    cubing competitions around the world.
+                </li>
+                <li>
+                    There are 17 official WCA events, including the 3×3 Cube,
+                    Pyraminx, Megaminx, Skewb, and Square-1.
+                </li>
+                <li>
+                    Not every twisty puzzle is a cube — some are pyramids,
+                    dodecahedrons, or other unique shapes.
+                </li>
+            </ul>
+        </div>
+    </section>
+    <!-- ========================= -->
+    <!-- CUBE COLLECTION -->
+    <!-- ========================= -->
+    <section class="container mb-5">
+        <div class="section-title text-center">
+            <h2>🧊 My Cube Collection</h2>
+            <p class="text-muted">
+                Here are the cubes that I currently own.
+            </p>
+        </div>
+        <div id="cubeContainer" class="row g-4">
+        </div>
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- ADD CUBE -->
+    <!-- ========================= -->
+    <section class="container mb-5">
+        <div class="add-cube-card">
+            <h2>➕ Add a Cube</h2>
+            <p class="text-muted">
+                Add a new puzzle to your collection.
+            </p>
+            <form id="cubeForm">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label class="form-label">
+                            Image URL
+                        </label>
+                        <input
+                            type="text"
+                            id="image"
+                            class="form-control"
+                            placeholder="Enter image URL"
+                            required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">
+                            Cube Name
+                        </label>
+                        <input
+                            type="text"
+                            id="name"
+                            class="form-control"
+                            placeholder="e.g. Rubik's 3x3"
+                            required>
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label">
+                            Description
+                        </label>
+                        <input
+                            type="text"
+                            id="description"
+                            class="form-control"
+                            placeholder="Describe the cube"
+                            required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">
+                            Fun Rating
+                        </label>
+                        <input
+                            type="number"
+                            id="fun"
+                            class="form-control"
+                            min="1"
+                            max="5"
+                            required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">
+                            Complexity Rating
+                        </label>
+                        <input
+                            type="number"
+                            id="complexity"
+                            class="form-control"
+                            min="1"
+                            max="5"
+                            required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">
+                            Coolness Rating
+                        </label>
+                        <input
+                            type="number"
+                            id="coolness"
+                            class="form-control"
+                            min="1"
+                            max="5"
+                            required>
+                    </div>
+                    <div class="col-12">
+                        <button
+                            type="submit"
+                            class="visit-btn">
+                            Add Cube →
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+    <footer>
+        © 2026 Aiden | Personal Portfolio
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../darkmode.js"></script>
+
+
+    <!-- ========================= -->
+    <!-- CUBE JAVASCRIPT -->
+    <!-- ========================= -->
 
     <script>
 
         const cubes = [
+
             {
                 image: "../Pictures/Aiden/Cubes/2x2.jpg",
                 name: "Rubik's 2x2",
@@ -103,6 +305,7 @@
                 complexity: 2,
                 coolness: 1
             },
+
             {
                 image: "../Pictures/Aiden/Cubes/3x3.jpg",
                 name: "Rubik's 3x3",
@@ -111,103 +314,209 @@
                 complexity: 2,
                 coolness: 1
             },
+
             {
-                complexity: 3,
-                coolness: 1,
-                description: "Slightly harder cube compared to the regular 3x3. Has parity which is annoying to solve",
-                fun: 3,
                 image: "../Pictures/Aiden/Cubes/4x4.jpg",
-                name: "Rubik's 4x4"
+                name: "Rubik's 4x4",
+                description: "Slightly harder than the regular 3x3. Has parity which is annoying to solve.",
+                fun: 3,
+                complexity: 3,
+                coolness: 1
             }
+
         ];
 
+
         const collectionGoal = 100;
-        const tbody = document.getElementById("cubeTableBody");
-        const form = document.getElementById("cubeForm");
+
+        const cubeContainer =
+            document.getElementById("cubeContainer");
+
+        const form =
+            document.getElementById("cubeForm");
+
+
+        // =========================
+        // STAR FUNCTION
+        // =========================
 
         function stars(num) {
+
             let output = "";
 
             for (let i = 0; i < num; i++) {
-                output += '⭐';
+                output += "⭐";
             }
 
             return output;
+
         }
+
+
+        // =========================
+        // DISPLAY CUBES
+        // =========================
+
+        function displayCubes() {
+
+            cubeContainer.innerHTML = "";
+
+            cubes.forEach((cube, index) => {
+
+                cubeContainer.innerHTML += `
+
+                    <div class="col-md-6 col-lg-4 cube-column">
+
+                        <div class="cube-card">
+
+                            <div class="cube-image-container">
+
+                                <img
+                                    src="${cube.image}"
+                                    alt="${cube.name}"
+                                    class="cube-image">
+
+                            </div>
+
+                            <div class="cube-card-body">
+
+                                <h3>
+                                    ${cube.name}
+                                </h3>
+
+                                <p class="cube-description">
+                                    ${cube.description}
+                                </p>
+
+                                <div class="rating">
+
+                                    <span>
+                                        🎉 Fun
+                                    </span>
+
+                                    <span>
+                                        ${stars(cube.fun)}
+                                    </span>
+
+                                </div>
+
+                                <div class="rating">
+
+                                    <span>
+                                        🧠 Complexity
+                                    </span>
+
+                                    <span>
+                                        ${stars(cube.complexity)}
+                                    </span>
+
+                                </div>
+
+                                <div class="rating">
+
+                                    <span>
+                                        😎 Coolness
+                                    </span>
+
+                                    <span>
+                                        ${stars(cube.coolness)}
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                `;
+
+            });
+
+        }
+
+
+        // =========================
+        // UPDATE STATISTICS
+        // =========================
 
         function updateStatistics() {
+
             let count = cubes.length;
-            // Update cube count
-            document.getElementById("cubeCount").textContent = count;
-            // Update progress text
+
+            document.getElementById("cubeCount").textContent =
+                count;
+
             document.getElementById("goalText").textContent =
                 `${count} / ${collectionGoal}`;
-            // Update progress bar
-            document.getElementById("goalProgress").value = count;
-            // Calculate percentage
-            let percentage = Math.round((count / collectionGoal) * 100);
+
+            let percentage =
+                Math.min(
+                    Math.round((count / collectionGoal) * 100),
+                    100
+                );
+
+            document.getElementById("goalProgress").style.width =
+                `${percentage}%`;
+
             document.getElementById("goalPercentage").textContent =
                 `${percentage}% Complete`;
-        }
-
-        function displayTable() {
-
-            tbody.innerHTML = "";
-
-            for (let cube of cubes) {
-
-                tbody.innerHTML += `
-            <tr>
-                <td rowspan="3">
-                    <img src="${cube.image}" height="150">
-                </td>
-
-                <td rowspan="3">${cube.name}</td>
-
-                <td rowspan="3">${cube.description}</td>
-
-                <td>Fun</td>
-
-                <td>${stars(cube.fun)}</td>
-            </tr>
-
-            <tr>
-                <td>Complexity</td>
-                <td>${stars(cube.complexity)}</td>
-            </tr>
-
-            <tr>
-                <td>Coolness</td>
-                <td>${stars(cube.coolness)}</td>
-            </tr>
-        `;
-            }
 
         }
-        displayTable();
+
+
+        // =========================
+        // INITIAL DISPLAY
+        // =========================
+
+        displayCubes();
+
         updateStatistics();
+
+
+        // =========================
+        // ADD CUBE
+        // =========================
 
         form.addEventListener("submit", function (event) {
 
             event.preventDefault();
 
             cubes.push({
-                image: document.getElementById("image").value,
-                name: document.getElementById("name").value,
-                description: document.getElementById("description").value,
-                fun: Number(document.getElementById("fun").value),
-                complexity: Number(document.getElementById("complexity").value),
-                coolness: Number(document.getElementById("coolness").value)
+
+                image:
+                    document.getElementById("image").value,
+
+                name:
+                    document.getElementById("name").value,
+
+                description:
+                    document.getElementById("description").value,
+
+                fun:
+                    Number(
+                        document.getElementById("fun").value
+                    ),
+
+                complexity:
+                    Number(
+                        document.getElementById("complexity").value
+                    ),
+
+                coolness:
+                    Number(
+                        document.getElementById("coolness").value
+                    )
+
             });
-            displayTable();
+
+            displayCubes();
+
             updateStatistics();
 
             form.reset();
-
         });
-
     </script>
-
 </body>
-
 </html>
