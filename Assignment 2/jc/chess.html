@@ -1,48 +1,87 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <title>My Hobby - Chess</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess</title>
+    <link rel="stylesheet" href="../navbar.css">
+    <link rel="stylesheet" href="../darkmode.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="ad.js" defer></script>
+    <script src="../darkmode.js"></script>
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
-
-    <script src="add.js" defer></script>
-    <script src="form.js" defer></script>
-
-    <style>
-        body {
-            background-color: #f8f9fa;
-        }
-
-        .backNav {
-            position: absolute;
-            top: 20px;
-            left: 20px;
-        }
-
-        #adScreen {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0,0,0,0.8);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            z-index: 999;
-        }
-
-        #adBox {
-            width: 500px;
-            max-width: 90%;
-        }
-    </style>
 </head>
 
-<body>
+<style>
+    #adScreen {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.8);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 999;
+    }
+
+    #adBox {
+        width: 500px;
+        max-width: 90%;
+    }
+</style>
+
+<nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="../Index.html">
+            🎨 Our Hobbies
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="../Index.html">Home</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link active" href="Aiden.html">Aiden</a>
+
+                    <div class="dropdown-content">
+                        <a href="#">Cubing</a>
+                        <a href="Music.html">Music</a>
+                        <a href="Anime.html">Anime</a>
+                        <a href="Manga.html">Manga</a>
+                    </div>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link" href="jc.html">Ji Cheung</a>
+
+                    <div class="dropdown-content">
+                        <a href="chess.html">Chess</a>
+                        <a href="Hiking.html">Hiking</a>
+                        <a href="Minecraft.html">Minecraft</a>
+                    </div>
+                </li>
+
+                <li class="nav-item">
+                    <button id="darkModeToggle" class="dark-mode-btn">
+                        🌙 Dark Mode
+                    </button>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
 
 <div id="adScreen">
     <div id="adBox" class="card shadow p-4 text-center">
@@ -77,200 +116,340 @@
     </div>
 </div>
 
-<div class="container py-5">
+<body>
 
-<nav class="backNav">
-    <a class="btn btn-outline-dark" href="jc.html">← Go back</a>
-</nav>
+    <div class="container mt-5">
 
-<header class="text-center mb-5">
-    <h1 class="display-3 fw-bold">♟ My Hobby: Chess</h1>
-    <p class="lead">Learning strategy, tactics, and improving decision making.</p>
-</header>
 
-<hr>
+        <!-- About -->
+        <div class="card mb-5">
 
-<div class="card shadow-sm mb-4">
-    <div class="card-body">
-        <h2>What is Chess?</h2>
-        <p>
-            Chess is a strategy board game played between two players.
-            Each player starts with 16 pieces and the objective is to checkmate
-            the opponent's king. Chess is one of the oldest and most popular games in the world.
+            <div class="card-body">
+
+                <h3>Welcome</h3>
+
+                <p>
+                    Welcome to my chess website! Whether you're just starting
+                    your chess journey or looking to improve your game,
+                    this website provides resources and a friendly community
+                    to help you grow.
+                </p>
+
+            </div>
+
+        </div>
+
+        <h1 class="text-center mb-4">Learn chess</h1>
+
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://picsum.photos/300/200?random=1" class="card-img-top">
+
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title mb-3">Openings</h5>
+                        <p class="card-text">
+                            Learn the fundamentals of a strong opening.
+                        </p>
+                        <ul>
+                            <li>Opening principles</li>
+                            <li>Piece development</li>
+                            <li>Common openings</li>
+                        </ul>
+
+                        <a href="openings.html" class="btn btn-primary mt-auto">
+                            Explore openings
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://picsum.photos/300/200?random=2" class="card-img-top" alt="Dog">
+
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title mb-3">Middlegame</h5>
+                        <p class="card-text">
+                            Improve tactical awareness and strategic decision-making.
+                        </p>
+                        <ul>
+                            <li>Attacking and defending</li>
+                            <li>Tactical patterns</li>
+                            <li>Positional play</li>
+                        </ul>
+                        <a href="middlegame.html" class="btn btn-success mt-auto">
+                            Explore middlegame
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://picsum.photos/300/200?random=3" class="card-img-top" alt="Rabbit">
+
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title mb-3">Endgames</h5>
+                        <p class="card-text">
+                            Learn how to convert advantages and save difficult positions.
+                        </p>
+                        <ul>
+                            <li>King and pawn engames</li>
+                            <li>Checkmate patterns</li>
+                            <li>Rook endgames</li>
+                        </ul>
+
+                        <a href="endgame.html" class="btn btn-danger mt-auto">
+                            Explore endgame
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <h1 class="text-center">🤝 Chess Community Hub</h1>
+
+        <p class="text-center text-muted mb-5">
+            Find a mentor, improve your chess, and share your knowledge with others.
         </p>
-    </div>
-</div>
 
-<div class="card shadow-sm mb-4">
-    <div class="card-body">
-        <h2>Why I Like Chess</h2>
-        <p>
-            I enjoy playing chess because it improves my thinking and
-            problem-solving skills. Very satisfying when finding sacrifices
-            that actually work (although they don't work half the time).
+
+        <!-- ============================= -->
+        <!-- MAIN OPTIONS -->
+        <!-- ============================= -->
+
+        <div class="row">
+
+            <!-- Find a Mentor -->
+            <div class="col-md-6 mb-4">
+
+                <div class="card h-100 shadow-sm">
+
+                    <div class="card-body d-flex flex-column">
+
+                        <h3 class="card-title">🔎 Find a Mentor</h3>
+
+                        <p>
+                            Looking to improve your chess?
+                            Browse experienced players who are willing to teach
+                            and find someone who matches your needs.
+                        </p>
+
+                        <ul>
+                            <li>Opening advice</li>
+                            <li>Middlegame strategy</li>
+                            <li>Endgame techniques</li>
+                            <li>Game analysis</li>
+                        </ul>
+
+                        <a href="#availableMentors" class="btn btn-primary mt-auto">
+
+                            Find a Mentor
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Become a Mentor -->
+            <div class="col-md-6 mb-4">
+
+                <div class="card h-100 shadow-sm">
+
+                    <div class="card-body d-flex flex-column">
+
+                        <h3 class="card-title">🎓 Become a Mentor</h3>
+
+                        <p>
+                            Enjoy helping others?
+                            Share your chess experience and help players
+                            improve their game.
+                        </p>
+
+                        <ul>
+                            <li>Coach beginners</li>
+                            <li>Review games</li>
+                            <li>Practice together</li>
+                            <li>Share opening knowledge</li>
+                        </ul>
+
+                        <button class="btn btn-success mt-auto" data-bs-toggle="collapse" data-bs-target="#mentorForm">
+
+                            Become a Mentor
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ============================= -->
+        <!-- MENTOR FORM -->
+        <!-- ============================= -->
+
+        <div class="collapse" id="mentorForm">
+
+            <div class="card shadow mt-4">
+
+                <div class="card-body">
+
+                    <h3>🎓 Become a Mentor</h3>
+
+                    <p class="text-muted">
+                        Create a profile so other chess players can find you.
+                    </p>
+
+
+                    <form id="mentorFormElement">
+
+
+                        <!-- Name -->
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Name
+                            </label>
+
+                            <input type="text" class="form-control" id="mentorName" required>
+
+                        </div>
+
+
+                        <!-- Rating -->
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Current Rating
+                            </label>
+
+                            <input type="number" class="form-control" id="mentorRating" min="0" max="3000" step="1"
+                                placeholder="e.g. 1800" required>
+
+                        </div>
+
+
+                        <!-- Platform -->
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Platform
+                            </label>
+
+                            <select class="form-select" id="mentorPlatform">
+
+                                <option>Chess.com</option>
+                                <option>Lichess</option>
+                                <option>Over the Board</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- What they teach -->
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                What can you teach?
+                            </label>
+
+                            <textarea class="form-control" rows="4" id="mentorTeach"
+                                placeholder="e.g. Openings, tactics, endgames..." required></textarea>
+
+                        </div>
+
+
+                        <!-- Availability -->
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Availability
+                            </label>
+
+                            <input type="text" class="form-control" id="mentorAvailability"
+                                placeholder="Weekends, Evenings..." required>
+
+                        </div>
+
+
+                        <!-- Contact -->
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Email
+                            </label>
+
+                            <input type="text" class="form-control" id="mentorContact" required>
+
+                        </div>
+
+
+                        <button type="submit" class="btn btn-success">
+
+                            Create Mentor Profile
+
+                        </button>
+
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ============================= -->
+        <!-- AVAILABLE MENTORS -->
+        <!-- ============================= -->
+
+        <hr class="my-5">
+
+
+        <h2 class="text-center mb-4" id="availableMentors">
+            🎓 Available Mentors
+        </h2>
+
+        <p class="text-center text-muted">
+            Browse mentors and find someone who can help you improve.
         </p>
+
+
+        <div id="communityPosts" class="row g-4">
+
+        </div>
+
     </div>
-</div>
 
-<div class="card shadow-sm mb-4">
-    <div class="card-body">
-        <h2>Benefits of Playing Chess</h2>
-
-        <ul class="list-group">
-            <li class="list-group-item">Improves critical thinking.</li>
-            <li class="list-group-item">Develops patience and concentration.</li>
-            <li class="list-group-item">Strengthens memory.</li>
-            <li class="list-group-item">Teaches planning and decision-making.</li>
-        </ul>
-    </div>
-</div>
-
-<h2 class="mt-5">Chess Pieces</h2>
-
-<table id="pieces" class="table table-striped table-hover table-bordered shadow">
-
-<tr>
-    <th>Piece</th>
-    <th>Movement</th>
-    <th>Usage</th>
-</tr>
-
-<tr>
-    <td>♔ King</td>
-    <td>Moves one square in any direction.</td>
-    <td>The most important piece. Protect it at all costs.</td>
-</tr>
-
-<tr>
-    <td>♕ Queen</td>
-    <td>Moves any number of squares horizontally, vertically, or diagonally.</td>
-    <td>The strongest piece. Used for attacking and defending.</td>
-</tr>
-
-<tr>
-    <td>♖ Rook</td>
-    <td>Moves horizontally or vertically.</td>
-    <td>Strong in open positions.</td>
-</tr>
-
-<tr>
-    <td>♗ Bishop</td>
-    <td>Moves diagonally.</td>
-    <td>Controls long diagonal lines.</td>
-</tr>
-
-<tr>
-    <td>♘ Knight</td>
-    <td>Moves in an L-shape and can jump pieces.</td>
-    <td>Creates forks and attacks unusual squares.</td>
-</tr>
-
-<tr>
-    <td>♙ Pawn</td>
-    <td>Moves forward and captures diagonally.</td>
-    <td>Controls the centre and promotes.</td>
-</tr>
-
-</table>
-
-<h2 class="mt-5">Good Beginner Openings</h2>
-
-<table id="openings" class="table table-dark table-hover shadow">
-
-<tbody id="openingTable">
-
-<tr>
-    <th>Opening</th>
-    <th>Moves</th>
-    <th>Explanation</th>
-</tr>
-
-<tr>
-    <td>Twin tower gambit</td>
-    <td>a4 h4 Ra3 Rh3 Re3 Rd3</td>
-    <td>Guaranteed to destroy your opponent.</td>
-</tr>
-
-<tr>
-    <td>Scotch Game</td>
-    <td>e4 e5 Nf3 Nc6 d4</td>
-    <td>Easy to learn and punish mistakes.</td>
-</tr>
-
-<tr>
-    <td>Caro-Kann Defense</td>
-    <td>e4 c6 d4 d5</td>
-    <td>Reliable opening leading to solid positions.</td>
-</tr>
-
-</tbody>
-</table>
-
-<div class="card shadow p-4 mt-5">
-
-<h2>Add Your Own Opening</h2>
-
-<form onsubmit="addOpening(event)">
-
-<label class="form-label">
-Opening Name:
-</label>
-
-<input class="form-control" type="text" id="openingName" required>
-
-<label class="form-label mt-3">
-Moves:
-</label>
-
-<input class="form-control" type="text" id="openingMoves" placeholder="Example: e4 e5 Nf3" required>
-
-<label class="form-label mt-3">
-Explanation:
-</label>
-
-<textarea class="form-control" id="openingExplanation" rows="4" required></textarea>
-
-<button class="btn btn-primary mt-3" type="submit">
-Add Opening
-</button>
-
-</form>
-
-</div>
-
-<div class="card shadow mt-5">
-
-<div class="card-body">
-
-<h2>A good beginner should always think about these three things:</h2>
-
-<ul class="list-group">
-
-<li class="list-group-item">
-<strong>Checks</strong> - Can you attack the enemy king?
-</li>
-
-<li class="list-group-item">
-<strong>Captures</strong> - Can you take an opponent's piece?
-</li>
-
-<li class="list-group-item">
-<strong>Attacks</strong> - Can you create a threat?
-</li>
-
-</ul>
-
-<h2 class="text-center mt-4">
-<strong>Checks → Captures → Attacks</strong>
-</h2>
-
-</div>
-
-</div>
-
-<hr class="mt-5">
-
-</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../darkmode.js"></script>
+    <script src="community.js"></script>
 
 </body>
+
+
 </html>
