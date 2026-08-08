@@ -1,595 +1,315 @@
-:root {
-    --background: #f8f9fa;
-    --card-background: white;
-    --hover-background: #f3f4f6;
-    --disabled-background: #f1e4df;
-    --text: #212529;
-    --muted-text: #6c757d;
-
-    --shadow: 0 .5rem 1rem rgba(0, 0, 0, .15);
-    --hover-shadow: 0 1rem 2rem rgba(0, 0, 0, .25);
-
-    --gradient: linear-gradient(to right, #ff7e5f, #feb47b);
-
-    --radius: 20px;
-}
-
-
-/* ========================= */
-/* DARK MODE */
-/* ========================= */
-
-body.dark-mode {
-    --background: #121212;
-    --card-background: #1e1e1e;
-    --hover-background: #2c2c2c;
-    --disabled-background: #3a2d29;
-    --text: #f5f5f5;
-    --muted-text: #b0b0b0;
-}
-
-body.dark-mode .text-muted {
-    color: var(--muted-text) !important;
-}
-
-
-/* ========================= */
-/* BODY */
-/* ========================= */
-
-body {
-    background: var(--background);
-    color: var(--text);
-
-    transition:
-        background .3s ease,
-        color .3s ease;
-}
-
-
-/* ========================= */
-/* HERO */
-/* ========================= */
-
-.hero {
-    padding: 70px 0 50px;
-}
-
-.hero h1 {
-    font-size: 3rem;
-    font-weight: bold;
-}
-
-.hero p {
-    max-width: 850px;
-    margin: 15px auto;
-
-    color: var(--muted-text);
-    font-size: 1.1rem;
-    line-height: 1.7;
-}
-
-
-/* ========================= */
-/* SECTION TITLE */
-/* ========================= */
-
-.section-title {
-    margin-bottom: 25px;
-}
-
-.section-title h2 {
-    font-weight: bold;
-}
-
-.section-title p {
-    color: var(--muted-text);
-}
-
-
-/* ========================= */
-/* STATISTICS */
-/* ========================= */
-
-.stat-card {
-    height: 100%;
-    padding: 25px;
-
-    text-align: center;
-
-    border-radius: var(--radius);
-
-    background: var(--card-background);
-
-    box-shadow: var(--shadow);
-
-    transition:
-        transform .3s ease,
-        box-shadow .3s ease;
-}
-
-.stat-card:hover {
-    transform: translateY(-6px);
-    box-shadow: var(--hover-shadow);
-}
-
-.stat-icon {
-    font-size: 2rem;
-    margin-bottom: 10px;
-}
-
-.stat-card h3 {
-    font-size: 2rem;
-    font-weight: bold;
-}
-
-.stat-card h5 {
-    font-weight: bold;
-}
-
-.stat-card p {
-    color: var(--muted-text);
-}
-
-
-/* ========================= */
-/* COLLECTION GOAL */
-/* ========================= */
-
-.goal-card {
-    padding: 25px;
-
-    border-radius: var(--radius);
-
-    background: var(--card-background);
-
-    box-shadow: var(--shadow);
-}
-
-.goal-card h5 {
-    font-weight: bold;
-}
-
-.progress {
-    height: 12px;
-    border-radius: 20px;
-    background: #e9ecef;
-}
-
-.progress-bar {
-    background: var(--gradient);
-}
-
-
-/* ========================= */
-/* DID YOU KNOW */
-/* ========================= */
-
-.info-card {
-    padding: 30px;
-
-    border-radius: var(--radius);
-
-    background: var(--card-background);
-
-    box-shadow: var(--shadow);
-}
-
-.info-card h2 {
-    margin-bottom: 20px;
-    font-weight: bold;
-}
-
-.info-card li {
-    margin-bottom: 12px;
-    color: var(--muted-text);
-}
-
-/* ========================= */
-/* Cubes */
-/* ========================= */
-
-.cubes {
-    background-color: var(--card-background);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-}
-
-/* ========================= */
-/* CUBE SEARCH */
-/* ========================= */
-
-.cube-search {
-    margin-bottom: 50px;
-}
-
-.search-icon {
-    border-color: var(--text);
-    background-color: var(--card-background);
-}
-/* ========================= */
-/* CUSTOM FILTER DROPDOWNS */
-/* ========================= */
-.filter-button {
-    width: 100%;
-
-    padding: 12px 15px;
-
-    border: 1px solid rgba(128, 128, 128, .25);
-    border-radius: 12px;
-
-    background-color: var(--card-background);
-    color: var(--text);
-    border-color: var(--text);
-
-    text-align: left;
-
-    cursor: pointer;
-
-    transition:
-        background-color .3s ease,
-        border-color .3s ease;
-}
-
-.filter-button:hover {
-    background-color: var(--hover-background);
-    border-color: #ff7e5f;
-}
-.cube-filter {
-    position: relative;
-    width: 100%;
-}
-
-.filter-dropdown {
-    position: absolute;
-
-    top: calc(100% + 8px);
-    left: 0;
-
-    width: 100%;
-
-    padding: 8px 0;
-
-    background-color: var(--card-background);
-
-    border-radius: 12px;
-
-    box-shadow: var(--shadow);
-
-    border: 1px solid rgba(128, 128, 128, .15);
-
-    z-index: 1000;
-
-    opacity: 0;
-    visibility: hidden;
-
-    transform: translateY(-8px);
-
-    transition:
-        opacity .2s ease,
-        transform .2s ease,
-        visibility .2s ease;
-}
-
-.filter-dropdown.show {
-    opacity: 1;
-    visibility: visible;
-
-    transform: translateY(0);
-}
-
-.filter-dropdown button {
-    display: block;
-
-    width: 100%;
-
-    padding: 10px 15px;
-
-    border: none;
-
-    background: transparent;
-
-    color: var(--text);
-
-    text-align: left;
-
-    cursor: pointer;
-
-    transition:
-        background-color .2s ease,
-        color .2s ease;
-}
-
-.filter-dropdown button:hover {
-    background-color: var(--hover-background);
-    color: #ff7e5f;
-}
-
-/* ========================= */
-/* DARK MODE */
-/* ========================= */
-
-
-
-body.dark-mode .filter-dropdown button {
-    color: var(--text);
-}
-
-body.dark-mode .filter-dropdown button:hover {
-    background-color: var(--hover-background);
-    color: #ff7e5f;
-}
-/* ========================= */
-/* CUBE CONTAINER */
-/* ========================= */
-
-.cube-container {
-    margin-top: 30px;
-}
-
-
-/* ========================= */
-/* CUBE CARDS */
-/* ========================= */
-
-.cube-card {
-    height: 100%;
-    overflow: hidden;
-
-    display: flex;
-    flex-direction: column;
-
-    border-radius: var(--radius);
-
-    background: var(--hover-background);
-    color: var(--text);
-
-    box-shadow: var(--shadow);
-
-    transition:
-        transform .35s ease,
-        box-shadow .35s ease;
-}
-
-.cube-card:hover {
-    transform: translateY(-6px);
-    box-shadow: var(--hover-shadow);
-}
-
-
-/* ========================= */
-/* CUBE IMAGE */
-/* ========================= */
-
-.cube-image-container {
-    height: 180px;
-    flex-shrink: 0;
-
-    overflow: hidden;
-
-    background: #f1f1f1;
-}
-
-.cube-image {
-    width: 100%;
-    height: 100%;
-
-    object-fit: cover;
-
-    transition:
-        transform .4s ease;
-}
-
-.cube-card:hover .cube-image {
-    transform: scale(1.05);
-}
-
-
-/* ========================= */
-/* CUBE CARD BODY */
-/* ========================= */
-
-.cube-card-body {
-    padding: 18px;
-
-    display: flex;
-    flex-direction: column;
-
-    flex: 1;
-}
-
-.cube-card-body h3 {
-    font-size: 1.25rem;
-    font-weight: bold;
-
-    margin-bottom: 8px;
-}
-
-.cube-description {
-    color: var(--muted-text);
-
-    margin-bottom: 15px;
-
-    line-height: 1.5;
-}
-
-
-/* ========================= */
-/* RATINGS */
-/* ========================= */
-
-.cube-ratings {
-    margin-top: auto;
-}
-
-.rating {
-    display: flex;
-
-    justify-content: space-between;
-    align-items: center;
-
-    padding: 8px 0;
-
-    border-bottom: 1px solid rgba(128, 128, 128, .15);
-}
-
-.rating:last-child {
-    border-bottom: none;
-}
-
-
-/* ========================= */
-/* PAGINATION */
-/* ========================= */
-
-.pagination {
-    margin-top: 30px;
-}
-
-.page-link {
-    color: var(--text);
-    background-color: var(--hover-background);
-    border-color: var(--card-background);
-}
-
-.page-link:hover {
-    color: #ff7e5f;
-    background-color: var(--hover-background);
-    border-color: #ff7e5f;
-}
-
-.page-item.active .page-link {
-    background: var(--gradient);
-    border-color: #ff7e5f;
-    color: white;
-}
-
-.pagination .page-item.disabled .page-link{
-    background-color: var(--disabled-background);
-    color: var(--muted-text);
-    border-color: var(--disabled-background);
-    cursor: not-allowed;
-}
-
-
-/* ========================= */
-/* ADD CUBE FORM */
-/* ========================= */
-
-.add-cube-card {
-    padding: 30px;
-
-    border-radius: var(--radius);
-
-    background: var(--card-background);
-
-    box-shadow: var(--shadow);
-}
-
-.add-cube-card h2 {
-    font-weight: bold;
-}
-
-
-/* ========================= */
-/* FORM */
-/* ========================= */
-
-.form-control {
-    border-radius: 12px;
-
-    padding: 12px;
-
-    background: var(--card-background);
-    color: var(--text);
-    border-color: var(--text);
-    
-}
-.form-control::placeholder{
-    color: var(--muted-text);
-}
-
-.form-control:focus {
-    border-color: #ff7e5f;
-    color: var(--text);
-    background-color: var(--hover-background);
-
-    box-shadow: var(--hover-shadow);
-}
-
-
-/* ========================= */
-/* ENTRANCE ANIMATION */
-/* ========================= */
-
-@keyframes cubeEntrance {
-
-    from {
-        opacity: 0;
-
-        transform:
-            translateY(50px) scale(.95);
-    }
-
-    to {
-        opacity: 1;
-
-        transform:
-            translateY(0) scale(1);
-    }
-
-}
-
-.cube-card {
-    opacity: 0;
-
-    animation:
-        cubeEntrance .7s ease-out forwards;
-}
-
-.cube-column:nth-child(1) .cube-card {
-    animation-delay: .1s;
-}
-
-.cube-column:nth-child(2) .cube-card {
-    animation-delay: .2s;
-}
-
-.cube-column:nth-child(3) .cube-card {
-    animation-delay: .3s;
-}
-
-.cube-column:nth-child(4) .cube-card {
-    animation-delay: .4s;
-}
-
-.cube-column:nth-child(5) .cube-card {
-    animation-delay: .5s;
-}
-
-.cube-column:nth-child(6) .cube-card {
-    animation-delay: .6s;
-}
-
-.cube-column:nth-child(7) .cube-card {
-    animation-delay: .7s;
-}
-
-.cube-column:nth-child(8) .cube-card {
-    animation-delay: .8s;
-}
-
-
-/* ========================= */
-/* FOOTER */
-/* ========================= */
-
-footer {
-    margin-top: 70px;
-
-    padding: 25px;
-
-    text-align: center;
-
-    color: var(--muted-text);
-}
+<!DOCTYPE html>
+<html lang="en">
+
+
+<nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="../Index.html">
+            🎨 Our Hobbies
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="../Index.html">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link active" href="Aiden.html">Aiden</a>
+                    <div class="dropdown-content">
+                        <a href="#">Cubing</a>
+                        <a href="Music.html">Music</a>
+                        <a href="Anime.html">Anime</a>
+                        <a href="Manga.html">Manga</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link" href="../jc/jc.html">Ji Cheung</a>
+                    <div class="dropdown-content">
+                        <a href="../jc/Chess.html">Chess</a>
+                        <a href="../jc/Hiking.html">Hiking</a>
+                        <a href="../jc/Minecraft.html">Minecraft</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <button id="darkModeToggle" class="dark-mode-btn">
+                        🌙 Dark Mode
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Aiden | Cubing</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../navbar.css">
+    <link rel="stylesheet" href="../darkmode.css">
+    <link rel="stylesheet" href="Cubing.css">
+
+</head>
+
+<body>
+    <!-- ========================= -->
+    <!-- HERO -->
+    <!-- ========================= -->
+
+    <header class="container hero text-center">
+        <h1>🧊 Cubing</h1>
+        <p>
+            Cubing is the practice of solving Rubik's Cubes and other twisty
+            puzzles. While some cubers focus on speed, competing to solve the
+            classic 3×3 cube in under 10 seconds, I prefer exploring a wide
+            variety of twisty puzzles.
+        </p>
+        <p>
+            I enjoy discovering the unique shapes, movement, and solving
+            techniques of each cube, as every puzzle presents its own exciting
+            challenge. Whether it's a simple 2×2 or a complex shapeshifting
+            puzzle, there's always something new to learn and solve.
+        </p>
+    </header>
+
+
+    <!-- ========================= -->
+    <!-- COLLECTION STATISTICS -->
+    <!-- ========================= -->
+
+    <section class="container mb-5">
+
+        <div class="section-title">
+            <h2>📊 Collection Statistics</h2>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-icon">📦</div>
+                    <h3 id="cubeCount">0</h3>
+                    <p>Cubes in Collection</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-icon">🧩</div>
+                    <h5>Hardest Puzzle</h5>
+                    <p>Puppet 1 & Puppet 2</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-icon">😄</div>
+                    <h5>Most Fun</h5>
+                    <p>Skewb</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="stat-card">
+                    <div class="stat-icon">❤️</div>
+                    <h5>Favourite Cube</h5>
+                    <p>Square-1</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Collection Goal -->
+
+        <div class="goal-card mt-4">
+            <div class="d-flex justify-content-between align-items-center">
+                <h5>🎯 Collection Goal</h5>
+                <strong id="goalText">
+                    0 / 100
+                </strong>
+            </div>
+            <div class="progress mt-3">
+                <div id="goalProgress" class="progress-bar" role="progressbar" style="width: 0%">
+                </div>
+            </div>
+            <p id="goalPercentage" class="text-muted mt-2 mb-0">
+                0% Complete
+            </p>
+        </div>
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- DID YOU KNOW -->
+    <!-- ========================= -->
+    <section class="container mb-5">
+        <div class="info-card">
+            <h2>💡 Did You Know?</h2>
+            <ul>
+                <li>
+                    The Rubik's Cube has over
+                    <strong>43 quintillion</strong>
+                    possible combinations.
+                </li>
+                <li>
+                    Ernő Rubik invented the Rubik's Cube in
+                    <strong>1974</strong>.
+                </li>
+                <li>
+                    The World Cube Association (WCA) organizes official
+                    cubing competitions around the world.
+                </li>
+                <li>
+                    There are 17 official WCA events, including the 3×3 Cube,
+                    Pyraminx, Megaminx, Skewb, and Square-1.
+                </li>
+                <li>
+                    Not every twisty puzzle is a cube — some are pyramids,
+                    dodecahedrons, or other unique shapes.
+                </li>
+            </ul>
+        </div>
+    </section>
+    <!-- ========================= -->
+    <!-- CUBE COLLECTION -->
+    <!-- ========================= -->
+    <section class="container mb-5 cubes">
+        <div class="section-title text-center">
+            <h2>🧊 My Cube Collection</h2>
+        </div>
+        <div class="container mb-5 cube-search">
+
+            <div class="row g-3 align-items-center">
+
+                <!-- Search Bar -->
+                <div class="col-md-6">
+                    <div class="input-group">
+                        <span class="input-group-text search-icon">
+                            🔍
+                        </span>
+
+                        <input type="text" id="cubeSearch" class="form-control" placeholder="Search cubes...">
+                    </div>
+                </div>
+
+                <!-- Rating Category -->
+                <div class="col-md-3">
+                    <div class="cube-filter">
+                        <button class="filter-button" id="ratingButton">
+                            ⭐ Sort by Rating
+                        </button>
+                        <div class="filter-dropdown" id="ratingDropdown">
+                            <button data-value="fun">
+                                🎉 Fun
+                            </button>
+                            <button data-value="complexity">
+                                🧠 Complexity
+                            </button>
+                            <button data-value="coolness">
+                                😎 Coolness
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Sort Order -->
+                <div class="col-md-3">
+                    <div class="cube-filter">
+                        <button class="filter-button" id="orderButton">
+                            ↓ Descending
+                        </button>
+                        <div class="filter-dropdown" id="orderDropdown">
+                            <button data-value="desc">
+                                ↓ Descending
+                            </button>
+                            <button data-value="asc">
+                                ↑ Ascending
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cube Cards -->
+            <div id="cubeContainer" class="row g-4 cube-container">
+                <!-- Cube cards will be dynamically inserted here -->
+            </div>
+
+            <!-- Pagination -->
+            <nav class="mt-5">
+                <ul id="pagination" class="pagination justify-content-center">
+                </ul>
+            </nav>
+
+        </div>
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- ADD CUBE -->
+    <!-- ========================= -->
+    <section class="container mb-5">
+        <div class="add-cube-card">
+            <h2>➕ Add a Cube</h2>
+            <p class="text-muted">
+                Add a new puzzle to your collection.
+            </p>
+            <form id="cubeForm">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label class="form-label">
+                            Image URL
+                        </label>
+                        <input type="text" id="image" class="form-control" placeholder="Enter image URL" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">
+                            Cube Name
+                        </label>
+                        <input type="text" id="name" class="form-control" placeholder="e.g. Rubik's 3x3" required>
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label">
+                            Description
+                        </label>
+                        <input type="text" id="description" class="form-control" placeholder="Describe the cube"
+                            required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">
+                            Fun Rating
+                        </label>
+                        <input type="number" id="fun" class="form-control" min="1" max="5" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">
+                            Complexity Rating
+                        </label>
+                        <input type="number" id="complexity" class="form-control" min="1" max="5" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">
+                            Coolness Rating
+                        </label>
+                        <input type="number" id="coolness" class="form-control" min="1" max="5" required>
+                    </div>
+                    <div class="col-12">
+                        <button type="submit" class="visit-btn">
+                            Add Cube →
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+    <footer>
+        © 2026 Aiden | Personal Portfolio
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../darkmode.js"></script>
+    <script src="Cubing.js"></script>
+</body>
+
+</html>
