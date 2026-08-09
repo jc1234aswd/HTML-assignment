@@ -59,6 +59,8 @@ body.dark-mode .text-muted {
 /* ========================= */
 .hobby-card {
     height: 100%;
+    display: flex;
+    flex-direction: column;
     overflow: hidden;
     border: none;
     border-radius: var(--radius);
@@ -97,8 +99,10 @@ body.dark-mode .text-muted {
 /* ========================= */
 .hobby-card .card-body {
     padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
-
 .card-title {
     font-weight: bold;
     color: var(--text);
@@ -111,23 +115,15 @@ body.dark-mode .text-muted {
 /* ========================= */
 /* VISIT BUTTON */
 /* ========================= */
-.visit-btn {
-    display: inline-block;
-    padding: 10px 24px;
-    border: none;
-    border-radius: 50px;
-    background: var(--gradient);
-    color: white;
-    font-weight: bold;
+.hobby-card-link {
+    display: block;
+    height: 100%;
     text-decoration: none;
-    box-shadow: 0 6px 15px rgba(0, 0, 0, .15);
-    transition: transform .3s ease, box-shadow .3s ease;
+    color: inherit;
 }
 
-.visit-btn:hover {
-    color: white;
-    transform: scale(1.05);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, .2);
+.hobby-card-link:hover {
+    color: inherit;
 }
 
 /* ========================= */
@@ -164,6 +160,29 @@ body.dark-mode .text-muted {
 
 .hobby-column:nth-child(4) .hobby-card {
     animation-delay: .4s;
+}
+/* ========================= */
+/* VISIT BUTTON */
+/* ========================= */
+.visit-btn {
+    display: block;
+    width: 100%;
+    margin: auto auto 0;
+    padding: 10px 24px;
+    border-radius: 50px;
+    text-align: center;
+    background: var(--gradient);
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, .15);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.visit-btn:hover {
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .2);
 }
 
 /* ========================= */
