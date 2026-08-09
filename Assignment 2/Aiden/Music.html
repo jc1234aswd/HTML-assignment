@@ -1,281 +1,531 @@
 <!DOCTYPE html>
 <html lang="en">
+<nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="../Index.html">
+            🎨 Our Hobbies
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="../Index.html">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link active" href="Aiden.html">Aiden</a>
+                    <div class="dropdown-content">
+                        <a href="Cubing.html">Cubing</a>
+                        <a href="#">Music</a>
+                        <a href="Anime.html">Anime</a>
+                        <a href="Manga.html">Manga</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link" href="../jc/jc.html">Ji Cheung</a>
+                    <div class="dropdown-content">
+                        <a href="../jc/Chess.html">Chess</a>
+                        <a href="../jc/Hiking.html">Hiking</a>
+                        <a href="../jc/Minecraft.html">Minecraft</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <button id="darkModeToggle" class="dark-mode-btn">
+                        🌙 Dark Mode
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
 
 <head>
     <meta charset="UTF-8">
     <title>Music</title>
-
-    <style>
-        table,
-        th,
-        td {
-            border: 1px solid black;
-            border-collapse: collapse;
-            padding: 8px;
-        }
-
-        hr {
-            height: 5px;
-            background-color: black;
-        }
-
-        img {
-            width: 150px;
-        }
-
-        .card {
-            border: 1px solid black;
-            padding: 15px;
-            width: 300px;
-            margin: 10px;
-        }
-    </style>
-
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../navbar.css">
+    <link rel="stylesheet" href="../darkmode.css">
+    <link rel="stylesheet" href="Music.css">
 </head>
 
-
 <body>
+    <!-- ================= HERO ================= -->
 
-    <nav>
-        <a href="Aiden.html">Go back</a>
-    </nav>
+    <header class="music-hero text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold">
+                🎵 Music
+            </h1>
+            <p class="lead text-muted mx-auto" style="max-width: 800px;">
+                My journey through different instruments, artists,
+                genres and songs.
+            </p>
+        </div>
+    </header>
 
+    <!-- ================= INTRODUCTION ================= -->
 
-    <h1>🎵 Music</h1>
-
-
-    <p>
-        <!-- Write your introduction about music here -->
-        The first instrument that I remember learning was the
-        ukelele, which I started playing when I was 7 years old.
-        From there, I expanded my musical journey to include the
-        guitar, bass and now drums. The journey of learning music
-        has been incredibly rewarding, allowing me to express myself
-        creatively and connect with others. Playing together in a
-        band is one of my favorite experience.
-    </p>
-
-
-    <hr>
-
+    <section class="container mb-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <div class="card shadow-sm p-4 music-card">
+                    <div class="card-body">
+                        <h2 class="card-title fw-bold">
+                            🎶 My Introduction to Music
+                        </h2>
+                        <p class="card-text text-muted">
+                            The first instrument that I remember learning was
+                            the ukelele, which I started playing when I was
+                            7 years old. From there, I expanded my musical
+                            journey to include the guitar, bass and now drums.
+                            The journey of learning music has been incredibly
+                            rewarding, allowing me to express myself creatively
+                            and connect with others. Playing together in a
+                            band is one of my favourite experiences.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- ================= MUSIC STATISTICS ================= -->
 
-    <h2>📊 Music Statistics</h2>
-
-    <div class="card">
-
-        <p>
-            🎸 Instruments Played: Guitar, Ukelele, Bass(a bit), Drums(learning)
-        </p>
-        <p>
-            🎤 Favourite Artist: Green Day, My Chemical Romance, Linkin Park
-        </p>
-        <p>
-            🎧 Favourite Genre: Rock, Emo
-        </p>
-        <p>
-            🥁 Band / Musical Groups:
-        </p>
-        <p>⭐ Favourite Songs:</p>
-        <ul>
-            <li>Basket Case - Green Day</li>
-            <li>Welcome to the Black Parade - My Chemical Romance</li>
-            <li>In the End - Linkin Park</li>
-        </ul>
-
-
-    </div>
-
-
-    <hr>
-
+    <section class="container mb-5">
+        <h2 class="text-center fw-bold mb-4">
+            📊 Music Statistics
+        </h2>
+        <div class="row g-4 justify-content-center">
+            <div class="col-sm-6 col-lg-3">
+                <div class="card h-100 text-center shadow-sm music-card">
+                    <div class="card-body">
+                        <h3>🎸</h3>
+                        <h5 class="fw-bold">
+                            Instruments
+                        </h5>
+                        <p class="text-muted mb-0">
+                            Guitar, Ukelele, Bass and Drums
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+                <div class="card h-100 text-center shadow-sm music-card">
+                    <div class="card-body">
+                        <h3>🎤</h3>
+                        <h5 class="fw-bold">
+                            Favourite Artists
+                        </h5>
+                        <p class="text-muted mb-0">
+                            Green Day, My Chemical Romance
+                            and Linkin Park
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+                <div class="card h-100 text-center shadow-sm music-card">
+                    <div class="card-body">
+                        <h3>🎧</h3>
+                        <h5 class="fw-bold">
+                            Favourite Genres
+                        </h5>
+                        <p class="text-muted mb-0">
+                            Rock and Emo
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+                <div class="card h-100 text-center shadow-sm music-card">
+                    <div class="card-body">
+                        <h3>⭐</h3>
+                        <h5 class="fw-bold">
+                            Favourite Songs
+                        </h5>
+                        <p class="text-muted mb-0">
+                            Basket Case,
+                            Black Parade and
+                            In the End
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- ================= INSTRUMENTS ================= -->
 
+    <section class="container mb-5">
+        <h2 class="fw-bold mb-4 text-center">
+            🎸 Instruments I Can Play
+        </h2>
+        <div class="table-responsive shadow-sm">
+            <table class="table table-bordered table-hover align-middle mb-0">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Instrument</th>
+                        <th>Skill Level</th>
+                        <th>When I Started</th>
+                        <th>Favourite Songs to Play</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>🎸 Guitar</td>
+                        <td>Grade 7</td>
+                        <td>2016</td>
+                        <td>
+                            Never Forget, Basket Case,
+                            Welcome to the Black Parade
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>🎸 Bass</td>
+                        <td>Intermediate</td>
+                        <td>2018</td>
+                        <td>Can't Stop</td>
+                    </tr>
+                    <tr>
+                        <td>🥁 Drums</td>
+                        <td>Beginner</td>
+                        <td>2025</td>
+                        <td>21 Guns, Creep</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
 
-    <h2>🎸 Instruments I Can Play</h2>
+    <!-- ================= ARTISTS ================= -->
 
+    <section class="container mb-5">
+        <h2 class="fw-bold text-center mb-4">
+            🎤 Artists I Listen To
+        </h2>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm music-card">
+                    <div class="card-body text-center">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKxA3QuTYDDNxm6c1UvVuBirWqoge-WEw_tCjThtAAlw&s"
+                            class="artist-image rounded-circle mb-3" alt="My Chemical Romance">
+                        <h3 class="h4 fw-bold">
+                            My Chemical Romance
+                        </h3>
+                        <p class="text-muted">
+                            Their songs are very emotional and they
+                            have a unique style that I really enjoy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm music-card">
+                    <div class="card-body text-center">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYi8dqxAfYW7EY2mWCq51Em8NbW30JRfWJNmzkDSzsig&s"
+                            class="artist-image rounded-circle mb-3" alt="Green Day">
+                        <h3 class="h4 fw-bold">
+                            Green Day
+                        </h3>
+                        <p class="text-muted">
+                            Green Day has really impactful songs
+                            that I enjoy singing and playing.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm music-card">
+                    <div class="card-body text-center">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRigQmcCeLKzFnNE9ZuG_S7L-IF4nWUVSfziH6A2Y7bKw&s=10"
+                            class="artist-image rounded-circle mb-3" alt="Linkin Park">
+                        <h3 class="h4 fw-bold">
+                            Linkin Park
+                        </h3>
+                        <p class="text-muted">
+                            Linkin Park combines rock, metal and
+                            electronic music with meaningful lyrics.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <table>
+    <!-- ================= FAVOURITE SONGS ================= -->
 
-        <tr>
-            <th>Instrument</th>
-            <th>Skill Level</th>
-            <th>When I Started</th>
-            <th>Favourite Songs to Play</th>
-        </tr>
+    <section class="container mb-5">
+        <h2 class="fw-bold text-center mb-4">
+            🎶 Favourite Songs
+        </h2>
+        <div id="songCarousel" class="carousel slide" data-bs-ride="false">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="row justify-content-center">
+                        <div class="col-md-8 col-lg-8">
+                            <div class="card shadow-sm music-card">
+                                <div class="card-body p-4 text-center">
+                                    <h3 class="fw-bold">
+                                        Basket Case
+                                    </h3>
+                                    <p class="text-muted mb-2">
+                                        Green Day • Punk Rock
+                                    </p>
+                                    <div class="ratio ratio-16x9 mt-3">
+                                        <iframe src="https://open.spotify.com/embed/track/6L89mwZXSOwYl76YXfX13s"
+                                            allowfullscreen
+                                            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                                            loading="lazy">
+                                        </iframe>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="row justify-content-center">
+                        <div class="col-md-8 col-lg-8">
+                            <div class="card shadow-sm music-card">
+                                <div class="card-body p-4 text-center">
+                                    <h3 class="fw-bold">
+                                        Welcome to the Black Parade
+                                    </h3>
+                                    <p class="text-muted mb-2">
+                                        My Chemical Romance • Alternative Rock / Emo
+                                    </p>
+                                    <div class="ratio ratio-16x9 mt-3">
+                                        <iframe src="https://open.spotify.com/embed/track/5wQnmLuC1W7ATsArWACrgW"
+                                            allowfullscreen
+                                            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                                            loading="lazy">
+                                        </iframe>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="row justify-content-center">
+                        <div class="col-md-8 col-lg-8">
+                            <div class="card shadow-sm music-card">
+                                <div class="card-body p-4 text-center">
+                                    <h3 class="fw-bold">
+                                        In the End
+                                    </h3>
+                                    <p class="text-muted mb-2">
+                                        Linkin Park • Nu Metal
+                                    </p>
+                                    <div class="ratio ratio-16x9 mt-3">
+                                        <iframe src="https://open.spotify.com/embed/track/60a0Rd6pjrkxjPbaKzXjfq"
+                                            allowfullscreen
+                                            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                                            loading="lazy">
+                                        </iframe>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="row justify-content-center">
+                        <div class="col-md-8 col-lg-8">
+                            <div class="card shadow-sm music-card">
+                                <div class="card-body p-4 text-center">
+                                    <h3 class="fw-bold">
+                                        Boulevard of Broken Dreams
+                                    </h3>
+                                    <p class="text-muted mb-2">
+                                        Green Day • Punk Rock
+                                    </p>
+                                    <div class="ratio ratio-16x9 mt-3">
+                                        <iframe data-testid="embed-iframe" style="border-radius:12px"
+                                            src="https://open.spotify.com/embed/track/1hwJKpe0BPUsq6UUrwBWTw?utm_source=generator&si=fc440886d3e1415e"
+                                            allowfullscreen=""
+                                            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                                            loading="lazy">
+                                        </iframe>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="row justify-content-center">
+                        <div class="col-md-8 col-lg-8">
+                            <div class="card shadow-sm music-card"></div>
+                                <div class="card-body p-4 text-center">
+                                    <h3 class="fw-bold">
+                                        Helena
+                                    </h3>
+                                    <p class="text-muted mb-2">
+                                        My Chemical Romance • Alternative Rock / Emo
+                                    </p>
+                                    <div class="ratio ratio-16x9 mt-3">
+                                        <iframe data-testid="embed-iframe" style="border-radius:12px"
+                                            src="https://open.spotify.com/embed/track/5dTHtzHFPyi8TlTtzoz1J9?utm_source=generator&si=860c0faab2734538"
+                                            allowfullscreen=""
+                                            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                                            loading="lazy">
+                                        </iframe>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
+            <!-- ================= NEXT/PREVIOUS BUTTON ================= -->
 
-        <tr>
-            <td>Guitar</td>
-            <td>Grade 7</td>
-            <td>2016</td>
-            <td>Never forget, Basket Case, Welcome to the Black Parade</td>
-        </tr>
-        <tr>
-            <td>Bass</td>
-            <td>Intermediate</td>
-            <td>2018</td>
-            <td>Can't Stop</td>
-        </tr>
-        <tr>
-            <td>Drums</td>
-            <td>Beginner</td>
-            <td>2025</td>
-            <td>21 Guns, Creep</td>
-        </tr>
-    </table>
+            <button class="carousel-control-prev" type="button" data-bs-target="#songCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">
+                    Previous
+                </span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#songCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">
+                    Next
+                </span>
+            </button>
 
+            <!-- ================= INDICATORS ================= -->
 
-    <hr>
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#songCarousel" data-bs-slide-to="0" class="active"
+                    aria-current="true">
+                </button>
+                <button type="button" data-bs-target="#songCarousel" data-bs-slide-to="1">
+                </button>
+                <button type="button" data-bs-target="#songCarousel" data-bs-slide-to="2">
+                </button>
+                <button type="button" data-bs-target="#songCarousel" data-bs-slide-to="3">
+                </button>
+                <button type="button" data-bs-target="#songCarousel" data-bs-slide-to="4">
+                </button>
+            </div>
+        </div>
+    </section>
 
+    <!-- ================= MUSIC JOURNEY ================= -->
 
-    <h2>🎤 Artists I Listen To</h2>
-
-    <div class="card">
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKxA3QuTYDDNxm6c1UvVuBirWqoge-WEw_tCjThtAAlw&s">
-        <h3>My Chemical Romance</h3>
-        <p>Their songs are very emotional and they have a unique style that I really enjoy. Some of my favorite songs by
-            them include "Welcome to the Black Parade" and "Helena."</p>
-    </div>
-    <div class="card">
-        <img
-            src="data:image/jpeg;base64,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">
-        <h3>Green Day</h3>
-        <p>Green day has really impactful songs that I enjoy singing and playing. Basket Case and Boulvard of Broken
-            Dreams are fantastic songs.</p>
-    </div>
-    <div class="card">
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRigQmcCeLKzFnNE9ZuG_S7L-IF4nWUVSfziH6A2Y7bKw&s=10">
-        <h3>Linkin Park</h3>
-        <p>
-            Linkin Park combines rock, metal and electronic music with meaningful lyrics.
-            My favourite songs are "In the End", "Numb", and "Faint".
-        </p>
-    </div>
-
-
-    <hr>
-
-
-
-    <h2>🎶 Favourite Songs</h2>
-    <table>
-        <tr>
-            <th>Song</th>
-            <th>Artist</th>
-            <th>Genre</th>
-        </tr>
-        <tr>
-            <td>Basket Case</td>
-            <td>Green Day</td>
-            <td>Punk Rock</td>
-        </tr>
-        <tr>
-            <td>Welcome to the Black Parade</td>
-            <td>My Chemical Romance</td>
-            <td>Alternative rock, Emo</td>
-        </tr>
-        <tr>
-            <td>In the End</td>
-            <td>Linkin Park</td>
-            <td>Nu Metal</td>
-        </tr>
-
-        <tr>
-            <td>Boulevard of Broken Dreams</td>
-            <td>Green Day</td>
-            <td>Punk Rock</td>
-        </tr>
-
-        <tr>
-            <td>Helena</td>
-            <td>My Chemical Romance</td>
-            <td>Alternative Rock / Emo</td>
-        </tr>
-    </table>
-
-
-    <hr>
-
-
-
-    <h2>🎼 My Music Journey</h2>
-    <p>
-        The first instrument I learnt was the ukelele when I was just 5,
-        it was simple and fun instrument consisting of 4 strings. I then moved on to the guitar at 7
-        , which was a bit more challenging but still fun. The guitar was my main instrument for a
-        long time, and I played it for many years. I joined a band for CCA in my secondary school,
-        which allowed me to have many opportunities to perform and improve my skills. I picked up the
-        bass while in secondary school too. It wasn't as hard as I thought it would be, as the bass was
-        a pretty simliar instrument to the guitar. Just recently, I started learning the drum as I wanted
-        to be able to play more instruments and expand my musical knowledge. I have been learning the
-        drums for a few months now, and I am enjoying it a lot. I hope to continue learning and improving
-        my skills in all the instruments I play.
-    </p>
-    <hr>
-
+    <section class="container mb-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <div class="card shadow-sm music-card">
+                    <div class="card-body p-4">
+                        <h2 class="fw-bold mb-3">
+                            🎼 My Music Journey
+                        </h2>
+                        <p class="text-muted">
+                            The first instrument I learnt was the ukelele
+                            when I was just 5. It was a simple and fun
+                            instrument consisting of 4 strings. I then
+                            moved on to the guitar at 7, which was a bit
+                            more challenging but still fun.
+                            <br><br>
+                            The guitar was my main instrument for a long
+                            time, and I played it for many years. I joined
+                            a band for CCA in my secondary school, which
+                            allowed me to have many opportunities to perform
+                            and improve my skills.
+                            <br><br>
+                            I picked up the bass while in secondary school
+                            too. It wasn't as hard as I thought it would be,
+                            as the bass was a pretty similar instrument to
+                            the guitar.
+                            <br><br>
+                            Just recently, I started learning the drums as
+                            I wanted to be able to play more instruments
+                            and expand my musical knowledge. I hope to
+                            continue learning and improving my skills in
+                            all the instruments I play.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- ================= GENRES ================= -->
 
+    <section class="container mb-5">
+        <h2 class="fw-bold text-center mb-4">
+            🎧 Genres I Enjoy
+        </h2>
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="list-group shadow-sm">
+                    <div class="list-group-item">
+                        <strong>🎸 Punk Rock</strong>
+                        <br>
+                        <span class="text-muted">
+                            Fast-paced songs with energetic guitar riffs.
+                        </span>
+                    </div>
+                    <div class="list-group-item">
+                        <strong>🎶 Alternative Rock / Emo</strong>
+                        <br>
+                        <span class="text-muted">
+                            Emotional lyrics and memorable melodies.
+                        </span>
+                    </div>
+                    <div class="list-group-item">
+                        <strong>🎤 Nu Metal</strong>
+                        <br>
+                        <span class="text-muted">
+                            Heavy guitar with rap and electronic influences.
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <h2>🎧 Genres I Enjoy</h2>
-    <ul>
-        <li>Punk Rock - Fast-paced songs with energetic guitar riffs.</li>
-        <li>Alternative Rock / Emo - Emotional lyrics and memorable melodies.</li>
-        <li>Nu Metal - Heavy guitar with rap and electronic influences.</li>
-    </ul>
+    <!-- ================= CURRENTLY LISTENING ================= -->
 
+    <section class="container mb-5">
+        <h2 class="fw-bold text-center mb-4">
+            🎵 Currently Listening To
+        </h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-8">
+                <div class="card text-center shadow-sm music-card">
+                    <div class="card-body">
+                        <h3 class="h5 fw-bold">
+                            The Kids Aren't Alright
+                        </h3>
+                        <p class="text-muted mb-1">
+                            The Offspring
+                        </p>
+                        <p class="text-muted">
+                            Album: Americana
+                        </p>
+                        <iframe data-testid="embed-iframe" style="border-radius:12px"
+                            src="https://open.spotify.com/embed/track/4EchqUKQ3qAQuRNKmeIpnf?utm_source=generator&si=1f0da6f5aeb44a63"
+                            width="100%" height="352" frameBorder="0" allowfullscreen=""
+                            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <hr>
+    <footer class="text-center py-4">
+        <p class="text-muted mb-0">
+            © 2026 Assignment 2 | Hobbies
+        </p>
+    </footer>
 
-
-
-    <h2>🎵 Song Previews</h2>
-
-    <div class="card">
-        <h3>Basket Case - Green Day</h3>
-
-        <iframe style="border-radius:12px"
-            src="https://open.spotify.com/embed/track/6L89mwZXSOwYl76YXfX13s?utm_source=generator" width="100%"
-            height="152" frameborder="0" allowfullscreen=""
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy">
-        </iframe>
-    </div>
-
-    <div class="card">
-        <h3>Welcome to the Black Parade - My Chemical Romance</h3>
-
-        <iframe style="border-radius:12px"
-            src="https://open.spotify.com/embed/track/5wQnmLuC1W7ATsArWACrgW?utm_source=generator" width="100%"
-            height="152" frameborder="0" allowfullscreen=""
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy">
-        </iframe>
-    </div>
-
-    <div class="card">
-        <h3>In the End - Linkin Park</h3>
-
-        <iframe style="border-radius:12px"
-            src="https://open.spotify.com/embed/track/60a0Rd6pjrkxjPbaKzXjfq?utm_source=generator" width="100%"
-            height="152" frameborder="0" allowfullscreen=""
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy">
-        </iframe>
-    </div>
-
-
-    <hr>
-
-
-    <h2>🎵 Currently Listening To</h2>
-
-
-    <div class="card">
-        <p>Song: The Kids aren't Alright</p>
-        <p>Artist: The Offspring</p>
-        <p>Album: Americana</p>
-    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../darkmode.js"></script>
 </body>
-
 </html>
