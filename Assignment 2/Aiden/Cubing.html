@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="../Index.html">
+            🎨 Our Hobbies
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="../Index.html">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link active" href="Aiden.html">Aiden</a>
+                    <div class="dropdown-content">
+                        <a href="#">Cubing</a>
+                        <a href="Music.html">Music</a>
+                        <a href="Anime.html">Anime</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link" href="../jc/jc.html">Ji Cheung</a>
+                    <div class="dropdown-content">
+                        <a href="../jc/Chess.html">Chess</a>
+                        <a href="../jc/Hiking.html">Hiking</a>
+                        <a href="../jc/Minecraft.html">Minecraft</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <button id="darkModeToggle" class="dark-mode-btn">
+                        🌙 Dark Mode
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Aiden | Cubing</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../navbar.css">
+    <link rel="stylesheet" href="../darkmode.css">
+    <link rel="stylesheet" href="Style.css">
+
+</head>
+
+<body>
+    <!-- ========================= -->
+    <!-- HERO -->
+    <!-- ========================= -->
+
+    <header class="text-center hero">
+        <div class="container">
+            <h1 class="display-3 fw-bold">🧊 Cubing</h1>
+            <p class="lead text-muted mx-auto" style="max-width: 800px;">
+                My collection of cubes that I own and the ratings for them.
+            </p>
+        </div>
+    </header>
+
+    <!-- ================= INTRODUCTION ================= -->
+
+    <section class="container mb-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <div class="card shadow-sm p-4 music-card">
+                    <div class="card-body">
+                        <h2 class="card-title fw-bold">
+                            🎲 What is cubing?
+                        </h2>
+                        <p class="card-text text-muted">
+                            Cubing is the practice of solving Rubik's Cubes and other twisty
+                            puzzles. While some cubers focus on speed, competing to solve the
+                            classic 3×3 cube in under 10 seconds, I prefer exploring a wide
+                            variety of twisty puzzles.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- COLLECTION STATISTICS -->
+    <!-- ========================= -->
+
+    <section class="container mb-5">
+        <h2 class="text-center fw-bold mb-4">
+            📊 Collection Statistics
+        </h2>
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-6 col-lg-3">
+                <div class="h-100 text-center shadow-sm card">
+                    <div class="card-body">
+                        <h3>📦</h3>
+                        <h5 class="fw-bold">
+                            Cubes in Collection
+                        </h5>
+                        <h2 id="cubeCount" class="text-muted mb-0">
+                            0
+                        </h2>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="h-100 text-center shadow-sm card">
+                    <div class="card-body">
+                        <h3>🧩</h3>
+                    <h5 class="fw-bold">
+                        Hardest Puzzles
+                    </h5>
+                    <h4 class="text-muted mb-0">Puppet 1 & Puppet 2</h4>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="h-100 text-center shadow-sm card">
+                    <div class="card-body">
+                        <h3>😄</h3>
+                    <h5 class="fw-bold">Most Fun</h5>
+                    <h4 class="text-muted mb-0">Skewb</h4>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="h-100 text-center shadow-sm card">
+                    <div class="card-body"><h3>❤️</h3>
+                    <h5 class="fw-bold">Favourite Cube</h5>
+                    <h4 class="text-muted mb-0">Square-1</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Collection Goal -->
+
+        <div class="goal-card mt-4">
+            <div class="d-flex justify-content-between align-items-center">
+                <h5>🎯 Collection Goal</h5>
+                <strong id="goalText">
+                    0 / 100
+                </strong>
+            </div>
+            <div class="progress mt-3">
+                <div id="goalProgress" class="progress-bar" role="progressbar" style="width: 0%">
+                </div>
+            </div>
+            <p id="goalPercentage" class="text-muted mt-2 mb-0">
+                0% Complete
+            </p>
+        </div>
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- DID YOU KNOW -->
+    <!-- ========================= -->
+    <section class="container mb-5">
+        <div class="card">
+            <h2>💡 Did You Know?</h2>
+            <ul>
+                <li>
+                    The Rubik's Cube has over
+                    <strong>43 quintillion</strong>
+                    possible combinations.
+                </li>
+                <li>
+                    Ernő Rubik invented the Rubik's Cube in
+                    <strong>1974</strong>.
+                </li>
+                <li>
+                    The World Cube Association (WCA) organizes official
+                    cubing competitions around the world.
+                </li>
+                <li>
+                    There are 17 official WCA events, including the 3×3 Cube,
+                    Pyraminx, Megaminx, Skewb, and Square-1.
+                </li>
+                <li>
+                    Not every twisty puzzle is a cube — some are pyramids,
+                    dodecahedrons, or other unique shapes.
+                </li>
+            </ul>
+        </div>
+    </section>
+    <!-- ========================= -->
+    <!-- CUBE COLLECTION -->
+    <!-- ========================= -->
+    <section class="container mb-5 cubes">
+        <div class="section-title text-center">
+            <h2>🧊 My Cube Collection</h2>
+        </div>
+        <div class="container mb-5 cube-search">
+
+            <div class="row g-3 align-items-center">
+
+                <!-- Search Bar -->
+                <div class="col-md-6">
+                    <div class="input-group">
+                        <span class="input-group-text search-icon">
+                            🔍
+                        </span>
+
+                        <input type="text" id="cubeSearch" class="form-control" placeholder="Search cubes...">
+                    </div>
+                </div>
+
+                <!-- Rating Category -->
+                <div class="col-md-3">
+                    <div class="cube-filter">
+                        <button class="filter-button" id="ratingButton">
+                            ⭐ Sort by Rating
+                        </button>
+                        <div class="filter-dropdown" id="ratingDropdown">
+                            <button data-value="fun">
+                                🎉 Fun
+                            </button>
+                            <button data-value="complexity">
+                                🧠 Complexity
+                            </button>
+                            <button data-value="coolness">
+                                😎 Coolness
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Sort Order -->
+                <div class="col-md-3">
+                    <div class="cube-filter">
+                        <button class="filter-button" id="orderButton">
+                            ↓ Descending
+                        </button>
+                        <div class="filter-dropdown" id="orderDropdown">
+                            <button data-value="desc">
+                                ↓ Descending
+                            </button>
+                            <button data-value="asc">
+                                ↑ Ascending
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cube Cards -->
+            <div id="cubeContainer" class="row g-4 cube-container">
+                <!-- Cube cards will be dynamically inserted here -->
+            </div>
+
+            <!-- Pagination -->
+            <nav class="mt-5">
+                <ul id="pagination" class="pagination justify-content-center">
+                </ul>
+            </nav>
+
+        </div>
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- ADD CUBE -->
+    <!-- ========================= -->
+    <section class="container mb-5">
+        <div class="add-cube-card">
+            <h2>➕ Add a Cube</h2>
+            <p class="text-muted">
+                Add a new puzzle to your collection.
+            </p>
+            <form id="cubeForm">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label class="form-label">
+                            Image URL
+                        </label>
+                        <input type="text" id="image" class="form-control" placeholder="Enter image URL" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">
+                            Cube Name
+                        </label>
+                        <input type="text" id="name" class="form-control" placeholder="e.g. Rubik's 3x3" required>
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label">
+                            Description
+                        </label>
+                        <input type="text" id="description" class="form-control" placeholder="Describe the cube"
+                            required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">
+                            Fun Rating
+                        </label>
+                        <input type="number" id="fun" class="form-control" min="1" max="5" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">
+                            Complexity Rating
+                        </label>
+                        <input type="number" id="complexity" class="form-control" min="1" max="5" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label">
+                            Coolness Rating
+                        </label>
+                        <input type="number" id="coolness" class="form-control" min="1" max="5" required>
+                    </div>
+                    <div class="col-12">
+                        <button type="submit" class="visit-btn">
+                            Add Cube →
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+    <footer class="text-center py-4">
+        <p class="text-muted mb-0">
+            © 2026 Assignment 2 | Hobbies
+        </p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../darkmode.js"></script>
+    <script src="Cubing.js"></script>
+</body>
+
+</html>

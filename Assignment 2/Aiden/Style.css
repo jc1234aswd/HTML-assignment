@@ -1,0 +1,598 @@
+:root {
+    --background: #f8f9fa;
+    --card-background: white;
+    --hover-background: #f3f4f6;
+    --disabled-background: #f1e4df;
+
+    --text: #212529;
+    --muted-text: #6c757d;
+
+    --border: #dee2e6;
+
+    --accent: #ff7e5f;
+    --accent-hover: #feb47b;
+
+    --shadow: 0 .5rem 1rem rgba(0, 0, 0, .15);
+    --hover-shadow: 0 1rem 2rem rgba(0, 0, 0, .25);
+
+    --gradient: linear-gradient(to right, #ff7e5f, #feb47b);
+
+    --radius: 20px;
+}
+
+/* ========================= */
+/* BODY */
+/* ========================= */
+
+body {
+    background: var(--background);
+    color: var(--text);
+    transition:
+        background .3s ease,
+        color .3s ease;
+}
+
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
+
+body.dark-mode {
+    --background: #121212;
+    --card-background: #1e1e1e;
+    --hover-background: #2c2c2c;
+    --disabled-background: #3a2d29;
+    
+    --text: #f5f5f5;
+    --muted-text: #b0b0b0;
+
+    --border: #444;
+
+    --accent: #ff8a65;
+    --accent-hover: #ffab91;
+}
+body.dark-mode .text-muted {
+    color: var(--muted-text) !important;
+}
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.hero {
+    padding: 70px 0 50px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.hero h2 {
+    font-weight: bold;
+    font-size: 2.5rem;
+}
+
+.hero p {
+    max-width: 850px;
+    margin: 15px auto;
+
+    color: var(--muted-text);
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+/* ========================= */
+/* CARDS */
+/* ========================= */
+.card {
+    height: 100%;
+    border: 2px solid transparent;
+    overflow: hidden;
+    border-radius: var(--radius);
+    background: var(--card-background);
+    color: var(--text);
+    box-shadow: var(--shadow);
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        background .3s ease,
+        border-color .3s ease;
+}
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--hover-shadow);
+    background: var(--hover-background);
+    border-color: var(--accent);
+}
+
+.card .card-body {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card h2,
+.card h3,
+.card h4,
+.card h5 {
+    color: var(--text);
+}
+.card p {
+    color: var(--muted-text);
+}
+
+/* ========================= */
+/* PROFILE IMAGES */
+/* ========================= */
+
+.profile-image {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+
+    display: block;
+    margin: auto;
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+}
+.card:hover .profile-image {
+    transform: scale(1.05);
+    box-shadow: var(--hover-shadow);
+}
+
+/* ========================= */
+/* CAROUSEL */
+/* ========================= */
+#songCarousel {
+    padding-bottom: 50px;
+}
+#songCarousel .carousel-item {
+    transition: transform .5s ease;
+}
+#songCarousel .card {
+    background: var(--card-background);
+    color: var(--text);
+    border: none;
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 2px solid transparent;
+    transition:
+        background .3s ease,
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+#songCarousel .card:hover {
+    border-color: var(--accent);
+}
+#songCarousel .carousel-control-prev,
+#songCarousel .carousel-control-next {
+    width: 8%;
+}
+#songCarousel .carousel-control-prev-icon,
+#songCarousel .carousel-control-next-icon {
+    background-color: var(--accent);
+    border-radius: 50%;
+    padding: 20px;
+    transition:
+        background-color .3s ease,
+        transform .2s ease;
+}
+#songCarousel .carousel-control-prev:hover .carousel-control-prev-icon,
+#songCarousel .carousel-control-next:hover .carousel-control-next-icon {
+    background-color: var(--accent-hover);
+    transform: scale(1.1);
+}
+#songCarousel .carousel-indicators {
+    bottom: 0;
+}
+#songCarousel .carousel-indicators button {
+    background-color: var(--muted-text);
+
+    transition:
+        background-color .3s ease,
+        transform .2s ease;
+}
+#songCarousel .carousel-indicators .active {
+    background-color: var(--accent);
+    transform: scale(1.2);
+}
+#songCarousel iframe {
+    border-radius: 12px;
+}
+#songCarousel .card:hover {
+    transform: none;
+    border-color: var(--accent);
+    box-shadow: var(--hover-shadow);
+}
+
+/* ========================= */
+/* TABLE */
+/* ========================= */
+
+.table {
+    background: var(--card-background);
+    color: var(--text);
+
+    border-color: var(--border);
+}
+
+
+.table td,
+.table th {
+    background: var(--card-background);
+    color: var(--text);
+
+    border-color: var(--border);
+}
+
+
+.table-hover > tbody > tr:hover > * {
+    background: var(--hover-background);
+    color: var(--text);
+}
+
+/* ========================= */
+/* BUTTON */
+/* ========================= */
+
+.btn {
+    display: inline-block;
+    margin-top: auto;
+    align-self: center;
+    width: 40%;
+    padding: 10px 24px;
+    border-radius: 50px;
+    background: var(--gradient);
+    color: white;
+    font-weight: bold;
+    letter-spacing: .5px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.btn:hover {
+    color: white;
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .2);
+}
+
+/* ========================= */
+/* AIDEN VISIT BUTTON */
+/* ========================= */
+.visit-btn {
+    display: inline-block;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 50px;
+    background: var(--gradient);
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, .15);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.visit-btn:hover {
+    color: white;
+    transform: scale(1.05);
+}
+/* ========================= */
+/* IMAGES */
+/* ========================= */
+
+.image {
+    width: 100%;
+    height: 300px;
+
+    object-fit: cover;
+
+    transition:
+        transform .4s ease,
+        opacity .4s ease;
+}
+/* ========================= */
+/* COLLECTION GOAL */
+/* ========================= */
+
+.goal-card {
+    padding: 25px;
+
+    border-radius: var(--radius);
+
+    background: var(--card-background);
+
+    box-shadow: var(--shadow);
+}
+
+.goal-card h5 {
+    font-weight: bold;
+}
+
+.progress {
+    height: 12px;
+    border-radius: 20px;
+    background: #e9ecef;
+}
+
+.progress-bar {
+    background: var(--gradient);
+}
+
+/* ========================= */
+/* Cubes */
+/* ========================= */
+
+.cubes {
+    background-color: var(--card-background);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+/* ========================= */
+/* CUBE SEARCH */
+/* ========================= */
+
+.cube-search {
+    margin-bottom: 50px;
+}
+
+.search-icon {
+    border-color: var(--text);
+    background-color: var(--card-background);
+}
+
+/* ========================= */
+/* CUSTOM FILTER DROPDOWNS */
+/* ========================= */
+.filter-button {
+    width: 100%;
+
+    padding: 12px 15px;
+
+    border: 1px solid rgba(128, 128, 128, .25);
+    border-radius: 12px;
+
+    background-color: var(--card-background);
+    color: var(--text);
+    border-color: var(--text);
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition:
+        background-color .3s ease,
+        border-color .3s ease;
+}
+
+.filter-button:hover {
+    background-color: var(--hover-background);
+    border-color: #ff7e5f;
+}
+
+.cube-filter {
+    position: relative;
+    width: 100%;
+}
+
+.filter-dropdown {
+    position: absolute;
+
+    top: calc(100% + 8px);
+    left: 0;
+
+    width: 100%;
+
+    padding: 8px 0;
+
+    background-color: var(--card-background);
+
+    border-radius: 12px;
+
+    box-shadow: var(--shadow);
+
+    border: 1px solid rgba(128, 128, 128, .15);
+
+    z-index: 1000;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(-8px);
+
+    transition:
+        opacity .2s ease,
+        transform .2s ease,
+        visibility .2s ease;
+}
+
+.filter-dropdown.show {
+    opacity: 1;
+    visibility: visible;
+
+    transform: translateY(0);
+}
+
+.filter-dropdown button {
+    display: block;
+
+    width: 100%;
+
+    padding: 10px 15px;
+
+    border: none;
+
+    background: transparent;
+
+    color: var(--text);
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition:
+        background-color .2s ease,
+        color .2s ease;
+}
+
+.filter-dropdown button:hover {
+    background-color: var(--hover-background);
+    color: #ff7e5f;
+}
+
+.cube-container {
+    margin-top: 30px;
+}
+
+/* ========================= */
+/* CUBE IMAGE */
+/* ========================= */
+
+.cube-image-container {
+    height: 180px;
+    flex-shrink: 0;
+
+    overflow: hidden;
+
+    background: #f1f1f1;
+}
+
+.cube-image {
+    width: 100%;
+    height: 100%;
+    border-radius: 2px;
+
+    object-fit: cover;
+
+    transition:
+        transform .4s ease;
+}
+
+/* ========================= */
+/* CUBE CARD BODY */
+/* ========================= */
+
+.cube-card-body {
+    padding: 18px;
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+}
+
+.cube-card-body h3 {
+    font-size: 1.25rem;
+    font-weight: bold;
+
+    margin-bottom: 8px;
+}
+
+.cube-description {
+    color: var(--muted-text);
+
+    margin-bottom: 15px;
+
+    line-height: 1.5;
+}
+
+/* ========================= */
+/* RATINGS */
+/* ========================= */
+
+.cube-ratings {
+    margin-top: auto;
+}
+
+.rating {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 8px 0;
+
+    border-bottom: 1px solid rgba(128, 128, 128, .15);
+}
+
+.rating:last-child {
+    border-bottom: none;
+}
+
+/* ========================= */
+/* ADD CUBE FORM */
+/* ========================= */
+
+.add-cube-card {
+    padding: 30px;
+
+    border-radius: var(--radius);
+
+    background: var(--card-background);
+
+    box-shadow: var(--shadow);
+}
+
+.add-cube-card h2 {
+    font-weight: bold;
+}
+/* ========================= */
+/* FORM */
+/* ========================= */
+
+.form-control {
+    border-radius: 12px;
+
+    padding: 12px;
+
+    background: var(--card-background);
+    color: var(--text);
+    border-color: var(--text);
+
+}
+
+.form-control::placeholder {
+    color: var(--muted-text);
+}
+
+.form-control:focus {
+    border-color: #ff7e5f;
+    color: var(--text);
+    background-color: var(--hover-background);
+
+    box-shadow: var(--hover-shadow);
+}
+
+/* ========================= */
+/* PAGINATION */
+/* ========================= */
+
+.pagination {
+    margin-top: 30px;
+}
+
+.page-link {
+    color: var(--text);
+    background-color: var(--hover-background);
+    border-color: var(--card-background);
+}
+
+.page-link:hover {
+    color: #ff7e5f;
+    background-color: var(--hover-background);
+    border-color: #ff7e5f;
+}
+
+.page-item.active .page-link {
+    background: var(--gradient);
+    border-color: #ff7e5f;
+    color: white;
+}
+
+.pagination .page-item.disabled .page-link {
+    background-color: var(--disabled-background);
+    color: var(--muted-text);
+    border-color: var(--disabled-background);
+    cursor: not-allowed;
+}
