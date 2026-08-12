@@ -57,46 +57,57 @@
 /* ========================= */
 /* DROPDOWN MENU */
 /* ========================= */
-.dropdown {
-    position: relative;
-    display: inline-block;
-}
 
-.dropdown-toggle::after {
-    border: none !important;
-    display: block !important;
-}
-
-.dropdown-content {
-    position: absolute;
-    top: 100%;
-    left: 0;
+.dropdown-menu {
     background: var(--card-background);
-    min-width: 160px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    opacity: 0;
-    transform: translateY(10px);
-    transition: all 0.3s;
-    pointer-events: none;
-    border-radius: 0.5rem;
+    box-shadow: var(--shadow);
 }
 
-.dropdown:hover .dropdown-content {
-    opacity: 1;
-    transform: translateY(0);
-    pointer-events: auto;
-}
-
-.dropdown-content a {
+.dropdown-item {
     color: var(--text);
-    padding: 0.5rem 1rem;
-    text-decoration: none;
-    display: block;
+    transition: background .2s ease, color .2s ease;
 }
 
-.dropdown-content a:hover {
-    color: #ff7e5f !important;
+.dropdown-item:hover {
     background: var(--hover-background);
+    color: var(--accent);
+}
+
+.dropdown-item:active {
+    background: var(--accent);
+    color: white;
+}
+
+/* ========================= */
+/* DESKTOP DROPDOWN HOVER */
+/* ========================= */
+
+@media (min-width: 992px) {
+
+    .navbar .dropdown:hover .dropdown-menu {
+        display: block;
+        margin-top: 0;
+    }
+
+    .navbar .dropdown:hover .dropdown-toggle {
+        color: var(--accent);
+    }
+
+    .navbar .dropdown-menu {
+        animation: dropdownFade .2s ease;
+    }
+}
+
+@keyframes dropdownFade {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 /* ========================= */
