@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TrailMate - Hiking</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../navbar.css">
+    <link rel="stylesheet" href="../darkmode.css">
+    <link rel="stylesheet" href ="../ad.css">
+    <script src="hiking.js" defer></script>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="../Index.html">
+            🎨 Our Hobbies
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="../Index.html">Home</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link active" href="Aiden.html">Aiden</a>
+
+                    <div class="dropdown-content">
+                        <a href="../Aiden/Cubing.css">Cubing</a>
+                        <a href="../Aiden/">Music</a>
+                        <a href="../Aiden/">Anime</a>
+                        <a href="../Aiden/">Manga</a>
+                    </div>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link" href="jc.html">Ji Cheung</a>
+
+                    <div class="dropdown-content">
+                        <a href="#">Chess</a>
+                        <a href="Hiking.html">Hiking</a>
+                        <a href="Minecraft.html">Minecraft</a>
+                    </div>
+                </li>
+
+                <li class="nav-item">
+                    <button id="darkModeToggle" class="dark-mode-btn">
+                        🌙 Dark Mode
+                    </button>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+    
+<a href="https://www.at-eventsgroup.sg/?gad_source=5&gad_campaignid=18073057820&gclid=EAIaIQobChMI3-LL3riWlgMVl4lGBB2NWy72EAEYASAAEgL8qvD_BwE"
+    target="_blank" rel="noopener noreferrer" class="fake-ad">
+    <div class="ad-label">ADVERTISEMENT</div> <img src="../Pictures/ad.png"
+        alt="Advertisement" class="ad-image">
+</a>
+
+<!-- About -->
+<div class="container mt-5">
+    <div class="card mb-5">
+
+    <div class="card-body">
+
+        <h3>Welcome</h3>
+
+        <p>
+            Welcome to my hiking website!
+        </p>
+
+    </div>
+
+</div>
+
+
+
+
+
+<!-- ============================== -->
+<!-- TRAIL FINDER -->
+<!-- ============================== -->
+
+<section id="trails" class="py-5">
+
+    <div class="container">
+
+        <h2 class="text-center mb-2">
+            🗺️ Find a Trail
+        </h2>
+
+        <p class="text-center text-muted mb-5">
+            Explore hiking trails around Singapore.
+        </p>
+
+
+        <!-- JavaScript will put the cards here -->
+
+        <div
+            id="trailResults"
+            class="row g-4">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ============================== -->
+<!-- HIKING BASICS -->
+<!-- ============================== -->
+
+<section id="basics" class="py-5 bg-light">
+
+    <div class="container">
+
+        <h2 class="text-center mb-2">
+            🎒 Hiking Basics
+        </h2>
+
+        <p class="text-center text-muted mb-5">
+            Learn the basics before heading out.
+        </p>
+
+
+        <div class="row g-4">
+
+
+            <div class="col-md-4">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="https://picsum.photos/500/300?random=10"
+                        class="card-img-top"
+                        alt="Hiking gear">
+
+                    <div class="card-body">
+
+                        <h4 class="card-title">
+                            🎒 Hiking Gear
+                        </h4>
+
+                        <p>
+                            Learn about essential equipment,
+                            clothing and what to pack.
+                        </p>
+
+                        <a
+                            href="#"
+                            class="btn btn-outline-success">
+
+                            Learn More
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="col-md-4">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="https://picsum.photos/500/300?random=11"
+                        class="card-img-top"
+                        alt="Navigation">
+
+                    <div class="card-body">
+
+                        <h4 class="card-title">
+                            🧭 Navigation
+                        </h4>
+
+                        <p>
+                            Learn how to read maps and
+                            navigate hiking trails.
+                        </p>
+
+                        <a
+                            href="#"
+                            class="btn btn-outline-success">
+
+                            Learn More
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="col-md-4">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="https://picsum.photos/500/300?random=12"
+                        class="card-img-top"
+                        alt="Hiking preparation">
+
+                    <div class="card-body">
+
+                        <h4 class="card-title">
+                            📋 Planning
+                        </h4>
+
+                        <p>
+                            Learn how to choose a suitable
+                            trail and prepare for your hike.
+                        </p>
+
+                        <a
+                            href="#"
+                            class="btn btn-outline-success">
+
+                            Learn More
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================================= -->
+<!-- HIKING COMMUNITY -->
+<!-- ================================= -->
+
+<section id="community" class="py-5">
+
+    <div class="container">
+
+        <h2 class="text-center mb-2">
+            🤝 Hiking Community
+        </h2>
+
+        <p class="text-center text-muted mb-5">
+            Meet other hikers, join a group, or create your own hike.
+        </p>
+
+
+        <div class="row">
+
+
+            <!-- Find Hikers -->
+
+            <div class="col-md-6 mb-4">
+
+                <div class="card h-100 shadow-sm">
+
+                    <div class="card-body d-flex flex-column">
+
+                        <h3 class="card-title">
+                            🥾 Find Hiking Partners
+                        </h3>
+
+                        <p>
+                            Looking for someone to hike with?
+                            Browse hiking events created by other
+                            members of the community.
+                        </p>
+
+                        <ul>
+                            <li>Find other hikers</li>
+                            <li>Discover planned hikes</li>
+                            <li>Join a hiking group</li>
+                            <li>Meet new people</li>
+                        </ul>
+
+                        <button
+                            class="btn btn-primary mt-auto"
+                            onclick="displayHikes()">
+
+                            Find Hikers
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Create Hike -->
+
+            <div class="col-md-6 mb-4">
+
+                <div class="card h-100 shadow-sm">
+
+                    <div class="card-body d-flex flex-column">
+
+                        <h3 class="card-title">
+                            📅 Create a Hike
+                        </h3>
+
+                        <p>
+                            Planning a hike?
+                            Create your own event and allow
+                            other hikers to join you.
+                        </p>
+
+                        <ul>
+                            <li>Choose a trail</li>
+                            <li>Set a date and time</li>
+                            <li>Choose a group size</li>
+                            <li>Meet other hikers</li>
+                        </ul>
+
+                        <button
+                            class="btn btn-success mt-auto"
+                            onclick="showHikeForm()">
+
+                            Create a Hike
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================================= -->
+        <!-- CREATE HIKE FORM -->
+        <!-- ================================= -->
+
+        <div
+            id="hikeForm"
+            class="card shadow mt-4"
+            style="display: none;">
+
+            <div class="card-body">
+
+                <h3>
+                    Create a Hike
+                </h3>
+
+
+                <form id="hikeFormElement">
+
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Your Name
+                        </label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="hikeName"
+                            required>
+
+                    </div>
+
+
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Trail
+                        </label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="hikeTrail"
+                            placeholder="e.g. MacRitchie Reservoir"
+                            required>
+
+                    </div>
+
+
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Date
+                        </label>
+
+                        <input
+                            type="date"
+                            class="form-control"
+                            id="hikeDate"
+                            required>
+
+                    </div>
+
+
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Time
+                        </label>
+
+                        <input
+                            type="time"
+                            class="form-control"
+                            id="hikeTime"
+                            required>
+
+                    </div>
+
+
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Maximum Group Size
+                        </label>
+
+                        <input
+                            type="number"
+                            class="form-control"
+                            id="hikeGroupSize"
+                            min="2"
+                            max="20"
+                            step="1"
+                            required>
+
+                    </div>
+
+
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Contact
+                        </label>
+
+                        <input
+                            type="email"
+                            class="form-control"
+                            id="hikeContact"
+                            placeholder="example@email.com"
+                            required>
+
+                    </div>
+
+
+
+                    <button
+                        type="submit"
+                        class="btn btn-success">
+
+                        Create Hike
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="btn btn-secondary"
+                        onclick="hideHikeForm()">
+
+                        Cancel
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================================= -->
+        <!-- HIKING EVENTS -->
+        <!-- ================================= -->
+
+        <hr class="my-5">
+
+        <h2 class="text-center mb-4">
+            Upcoming Hikes
+        </h2>
+
+        <div
+            id="hikingPosts"
+            class="row g-4">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</body>
+
+</html>
