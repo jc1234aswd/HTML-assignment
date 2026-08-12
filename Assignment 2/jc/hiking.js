@@ -1,178 +1,3 @@
-// =====================================
-// TRAIL DATA
-// =====================================
-
-const trails = [
-
-    {
-        name: "MacRitchie Reservoir",
-        location: "Central Singapore",
-        difficulty: "Moderate",
-        distance: "11 km",
-        duration: "3–4 hours",
-        description:
-            "A scenic trail through the Central Catchment Nature Reserve."
-    },
-
-
-    {
-        name: "Bukit Timah Nature Reserve",
-        location: "Central Singapore",
-        difficulty: "Moderate",
-        distance: "6 km",
-        duration: "2–3 hours",
-        description:
-            "A popular nature reserve featuring Singapore's highest natural point."
-    },
-
-
-    {
-        name: "Southern Ridges",
-        location: "Southern Singapore",
-        difficulty: "Easy",
-        distance: "10 km",
-        duration: "3–4 hours",
-        description:
-            "A scenic route connecting several parks and green spaces."
-    },
-
-
-    {
-        name: "Chestnut Nature Park",
-        location: "Central Singapore",
-        difficulty: "Easy",
-        distance: "5 km",
-        duration: "2 hours",
-        description:
-            "A peaceful nature park with trails surrounded by lush greenery."
-    },
-
-
-    {
-        name: "Coney Island Park",
-        location: "Northeastern Singapore",
-        difficulty: "Easy",
-        distance: "4.5 km",
-        duration: "1–2 hours",
-        description:
-            "A coastal trail with scenic views and natural habitats."
-    },
-
-
-    {
-        name: "Pulau Ubin",
-        location: "Northeastern Singapore",
-        difficulty: "Moderate",
-        distance: "Varies",
-        duration: "2–4 hours",
-        description:
-            "Explore Singapore's rustic island landscapes by foot or bicycle."
-    }
-
-];
-
-
-
-// =====================================
-// DISPLAY TRAILS
-// =====================================
-
-function displayTrails() {
-
-    const trailResults =
-        document.getElementById("trailResults");
-
-
-    // Clear the container
-
-    trailResults.innerHTML = "";
-
-
-    // Create a card for each trail
-
-    trails.forEach(function (trail) {
-
-        trailResults.innerHTML += `
-
-            <div class="col-md-6 col-lg-4">
-
-                <div class="card h-100 shadow-sm">
-
-                    <div class="card-body d-flex flex-column">
-
-
-                        <h4 class="card-title">
-
-                            🥾 ${trail.name}
-
-                        </h4>
-
-
-                        <p class="text-muted">
-
-                            📍 ${trail.location}
-
-                        </p>
-
-
-                        <p>
-
-                            <strong>Difficulty:</strong>
-                            ${trail.difficulty}
-
-                        </p>
-
-
-                        <p>
-
-                            <strong>Distance:</strong>
-                            ${trail.distance}
-
-                        </p>
-
-
-                        <p>
-
-                            <strong>Duration:</strong>
-                            ${trail.duration}
-
-                        </p>
-
-
-                        <p>
-
-                            ${trail.description}
-
-                        </p>
-
-
-                        <button
-                            class="btn btn-outline-success mt-auto">
-
-                            Learn More
-
-                        </button>
-
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        `;
-
-    });
-
-}
-
-
-
-// =====================================
-// START
-// =====================================
-
-displayTrails();
 
 
 
@@ -381,12 +206,19 @@ function displayHikes() {
                             ${hike.groupSize}
 
                         </p>
+                        
+                        <!-- Contact organiser -->
+                        <p>
+                            <strong>Organiser Contact:</strong>
+                            ${hike.contact}
+                        </p>
+
 
 
                         <!-- Join button -->
 
                         <button
-                            class="btn btn-success mt-auto"
+                            class="visit-btn"
                             onclick="joinHike(${hike.id})">
 
                             Join Hike
@@ -394,21 +226,10 @@ function displayHikes() {
                         </button>
 
 
-                        <!-- Contact organiser -->
-
-                        <a
-                            href="mailto:${hike.contact}"
-                            class="btn btn-outline-primary mt-2">
-
-                            Contact Organiser
-
-                        </a>
-
-
                         <!-- Delete button -->
 
                         <button
-                            class="btn btn-outline-danger mt-2"
+                            class="visit-btn"
                             onclick="deleteHike(${hike.id})">
 
                             Delete Hike
