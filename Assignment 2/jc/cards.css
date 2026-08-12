@@ -1,0 +1,29 @@
+/* Make all hiking card images the same size */
+#basics .card-img-top {
+    height: 330px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Make all cards in the row equal height */
+#basics .card {
+    height: 100%;
+}
+
+/* Minecraft cards */
+.row.g-4 .card-img-top {
+    height: 250px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Make all cards in the row the same height */
+.row.g-4 .card {
+    height: 100%;
+}
+
+/* Keep the buttons aligned at the bottom */
+.row.g-4 .card-body {
+    display: flex;
+    flex-direction: column;
+}
