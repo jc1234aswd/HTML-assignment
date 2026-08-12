@@ -596,3 +596,71 @@ body.dark-mode .text-muted {
     border-color: var(--disabled-background);
     cursor: not-allowed;
 }
+
+/* ========================= */
+/* MOBILE RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 768px) {
+    section {
+        margin-bottom: 40px !important;
+    }
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .hero {
+        padding: 50px 15px 40px;
+    }
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .card {
+        width: 100%;
+    }
+    .card-body {
+        padding: 20px;
+    }
+
+    .profile-image {
+        width: 140px;
+        height: 140px;
+    }
+    .table-responsive {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    .table {
+        min-width: 600px;
+    }
+    #songCarousel {
+        padding-bottom: 45px;
+    }
+    #songCarousel .col-md-8 {
+        width: 90%;
+    }
+    #songCarousel .card-body {
+        padding: 15px;
+    }
+    #songCarousel h3 {
+        font-size: 1.2rem;
+    }
+    #songCarousel iframe {
+        min-height: 180px;
+    }
+    #songCarousel .carousel-control-prev,
+    #songCarousel .carousel-control-next {
+        width: 7%;
+    }
+
+    .ratio {
+        width: 100%;
+    }
+    footer {
+        margin-top: 40px;
+    }
+}
