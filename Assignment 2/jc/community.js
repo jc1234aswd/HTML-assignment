@@ -109,20 +109,16 @@ function displayMentors() {
                         </p>
 
 
-                        <!-- Contact button -->
-
-                        <a href="mailto:${mentor.contact}"
-                           class="btn btn-success mt-auto">
-
-                            Contact Mentor
-
-                        </a>
+                        <p>
+                            <strong>Email</strong>
+                            ${mentor.contact}
+                        </p>
 
 
                         <!-- Delete button -->
 
                         <button
-                            class="btn btn-outline-danger mt-2"
+                            class="visit-btn mt-2"
                             onclick="deleteMentor(${mentor.id})">
 
                             Delete Profile
