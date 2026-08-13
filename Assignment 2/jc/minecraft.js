@@ -196,21 +196,19 @@ function displayMinecraftPosts() {
                         </p>
 
 
-                        <!-- Contact button -->
+                        <p>
 
-                        <a
-                            href="mailto:${post.contact}"
-                            class="btn btn-primary mt-auto">
+                            <strong>Contact owner:</strong>
+                            ${post.contact}
 
-                            Contact Player
+                        </p>
 
-                        </a>
 
 
                         <!-- Delete button -->
 
                         <button
-                            class="btn btn-outline-danger mt-2"
+                            class="visit-btn mt-2"
                             onclick="deleteMinecraftPost(${post.id})">
 
                             Delete Post
