@@ -229,7 +229,7 @@ function displayHikes() {
                         <!-- Delete button -->
 
                         <button
-                            class="visit-btn"
+                            class="visit-btn mt-2"
                             onclick="deleteHike(${hike.id})">
 
                             Delete Hike
