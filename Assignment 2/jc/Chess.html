@@ -8,16 +8,16 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="../navbar.css">
     <link rel="stylesheet" href="../Aiden/Style.css">
-    <link rel="stylesheet" href ="../ad.css">
+    <link rel="stylesheet" href="../ad.css">
 
-    
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
     <script src="../darkmode.js" defer></script>
     <script src="community.js" defer></script>
     <script src="../loading.js" defer></script>
     <link rel="stylesheet" href="../loading.css">
 
-    
+
 </head>
 <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
     <div class="container">
@@ -33,8 +33,8 @@
                     <a class="nav-link" href="../Index.html">Home</a>
                 </li>
                 <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="../Aiden/Aiden.html" role="button" data-bs-toggle="dropdown"
-                        aria-expanded="false">Aiden</a>
+                    <a class="nav-link dropdown-toggle" href="../Aiden/Aiden.html" role="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">Aiden</a>
                     <ul class="dropdown-menu">
                         <li><a class="dropdown-item" href="../Aiden/Cubing.html">Cubing</a></li>
                         <li><a class="dropdown-item" href="../Aiden/Music.html">Music</a></li>
@@ -177,246 +177,283 @@
         </div>
 
         <br></br>
-        
-        <h1 class="text-center">🤝 Chess Community Hub</h1>
-
-        <p class="text-center text-muted mb-5">
-            Find a mentor, improve your chess, and share your knowledge with others.
-        </p>
 
 
-        <!-- ============================= -->
-        <!-- MAIN OPTIONS -->
-        <!-- ============================= -->
+        <!-- ================================= -->
+        <!-- CHESS COMMUNITY -->
+        <!-- ================================= -->
 
-        <div class="row">
+        <section id="community" class="py-5">
 
-            <!-- Find a Mentor -->
-            <div class="col-md-6 mb-4">
+            <div class="container">
 
-                <div class="card h-100 shadow-sm">
+                <h1 class="text-center">
+                    🤝 Chess Community
+                </h1>
 
-                    <div class="card-body d-flex flex-column">
+                <p class="text-center text-muted mb-5">
+                    Connect with other chess players, find mentors,
+                    and share your knowledge.
+                </p>
 
-                        <h3 class="card-title">🔎 Find a Mentor</h3>
 
-                        <p>
-                            Looking to improve your chess?
-                            Browse experienced players who are willing to teach
-                            and find someone who matches your needs.
-                        </p>
+                <!-- ================================= -->
+                <!-- COMMUNITY OPTIONS -->
+                <!-- ================================= -->
 
-                        <ul>
-                            <li>Opening advice</li>
-                            <li>Middlegame strategy</li>
-                            <li>Endgame techniques</li>
-                            <li>Game analysis</li>
-                        </ul>
+                <div class="row g-4">
 
-                        <a href="#availableMentors" class="visit-btn btn-primary mt-auto">
+                    <!-- Find a Mentor -->
 
-                            Find a Mentor
+                    <div class="col-md-6">
 
-                        </a>
+                        <div class="card h-100 shadow-sm">
+
+                            <div class="card-body d-flex flex-column">
+
+                                <h3 class="card-title">
+                                    🔎 Find a Mentor
+                                </h3>
+
+                                <p>
+                                    Looking to improve your chess?
+                                    Find an experienced player who can
+                                    help you develop your skills.
+                                </p>
+
+                                <ul>
+                                    <li>Opening advice</li>
+                                    <li>Middlegame strategy</li>
+                                    <li>Endgame techniques</li>
+                                    <li>Game analysis</li>
+                                </ul>
+
+                                <button class="visit-btn mt-auto align-self-center" onclick="displayCommunityPosts()">
+
+                                    Find a Mentor
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Become a Mentor -->
+
+                    <div class="col-md-6">
+
+                        <div class="card h-100 shadow-sm">
+
+                            <div class="card-body d-flex flex-column">
+
+                                <h3 class="card-title">
+                                    ➕ Become a Mentor
+                                </h3>
+
+                                <p>
+                                    Share your chess knowledge and help
+                                    other players improve their skills.
+                                </p>
+
+                                <ul>
+                                    <li>Coach beginners</li>
+                                    <li>Review games</li>
+                                    <li>Share strategies</li>
+                                    <li>Practice together</li>
+                                </ul>
+
+                                <button class="visit-btn mt-auto align-self-center" onclick="showMentorForm()">
+
+                                    Become a Mentor
+
+                                </button>
+
+                            </div>
+
+                        </div>
 
                     </div>
 
                 </div>
 
-            </div>
 
+                <!-- ================================= -->
+                <!-- MENTOR FORM -->
+                <!-- ================================= -->
 
-            <!-- Become a Mentor -->
-            <div class="col-md-6 mb-4">
+                <div id="mentorForm" class="card shadow mt-4" style="display: none;">
 
-                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
 
-                    <div class="card-body d-flex flex-column">
+                        <h3>
+                            ➕ Become a Mentor
+                        </h3>
 
-                        <h3 class="card-title">🎓 Become a Mentor</h3>
-
-                        <p>
-                            Enjoy helping others?
-                            Share your chess experience and help players
-                            improve their game.
+                        <p class="text-muted">
+                            Create a profile so other chess players
+                            can find you.
                         </p>
 
-                        <ul>
-                            <li>Coach beginners</li>
-                            <li>Review games</li>
-                            <li>Practice together</li>
-                            <li>Share opening knowledge</li>
-                        </ul>
 
-                        <button class="visit-btn mt-auto" data-bs-toggle="collapse" data-bs-target="#mentorForm">
+                        <form id="mentorFormElement">
 
-                            Become a Mentor
 
-                        </button>
+                            <!-- Name -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Name
+                                </label>
+
+                                <input type="text" class="form-control" id="mentorName" required>
+
+                            </div>
+
+
+                            <!-- Rating -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Current Rating
+                                </label>
+
+                                <input type="number" class="form-control" id="mentorRating" min="0" step="1"
+                                    placeholder="e.g. 1800" required>
+
+                            </div>
+
+
+                            <!-- Platform -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Platform
+                                </label>
+
+                                <select class="form-select form-control" id="mentorPlatform">
+
+                                    <option>
+                                        Chess.com
+                                    </option>
+
+                                    <option>
+                                        Lichess
+                                    </option>
+
+                                    <option>
+                                        Over the Board
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <!-- What they teach -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    What can you teach?
+                                </label>
+
+                                <textarea class="form-control" rows="4" id="mentorTeach"
+                                    placeholder="e.g. Openings, tactics, endgames..." required></textarea>
+
+                            </div>
+
+
+                            <!-- Availability -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Availability
+                                </label>
+
+                                <input type="text" class="form-control" id="mentorAvailability"
+                                    placeholder="Weekends, Evenings..." required>
+
+                            </div>
+
+
+                            <!-- Contact -->
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    Email
+                                </label>
+
+                                <input type="text" class="form-control" id="mentorContact" required>
+
+                            </div>
+
+
+                            <!-- Buttons -->
+
+                            <button type="submit" class="visit-btn">
+
+                                Create Mentor Profile
+
+                            </button>
+
+
+                            <button type="button" class="visit-btn mt-2" onclick="hideMentorForm()">
+
+                                Cancel
+
+                            </button>
+
+
+                        </form>
 
                     </div>
 
                 </div>
 
-            </div>
 
-        </div>
+                <!-- ================================= -->
+                <!-- AVAILABLE MENTORS -->
+                <!-- ================================= -->
 
-
-
-        <!-- ============================= -->
-        <!-- MENTOR FORM -->
-        <!-- ============================= -->
-
-        <div class="collapse" id="mentorForm">
-
-            <div class="card shadow mt-4">
-
-                <div class="card-body">
-
-                    <h3>🎓 Become a Mentor</h3>
-
-                    <p class="text-muted">
-                        Create a profile so other chess players can find you.
-                    </p>
+                <hr class="my-5">
 
 
-                    <form id="mentorFormElement">
+                <h2 class="text-center mb-4" id="availableMentors">
+
+                    🎓 Available Mentors
+
+                </h2>
+
+                <p class="text-center text-muted">
+
+                    Browse mentors and find someone who can
+                    help you improve.
+
+                </p>
 
 
-                        <!-- Name -->
-
-                        <div class="mb-3">
-
-                            <label class="form-label">
-                                Name
-                            </label>
-
-                            <input type="text" class="form-control" id="mentorName" required>
-
-                        </div>
-
-
-                        <!-- Rating -->
-
-                        <div class="mb-3">
-
-                            <label class="form-label">
-                                Current Rating
-                            </label>
-
-                            <input type="number" class="form-control" id="mentorRating" min="0" step="1"
-                                placeholder="e.g. 1800" required>
-
-                        </div>
-
-
-                        <!-- Platform -->
-
-                        <div class="mb-3">
-
-                            <label class="form-label">
-                                Platform
-                            </label>
-
-                            <select class="form-select form-control" id="mentorPlatform">
-
-                                <option>Chess.com</option>
-                                <option>Lichess</option>
-                                <option>Over the Board</option>
-
-                            </select>
-
-                        </div>
-
-
-                        <!-- What they teach -->
-
-                        <div class="mb-3">
-
-                            <label class="form-label">
-                                What can you teach?
-                            </label>
-
-                            <textarea class="form-control" rows="4" id="mentorTeach"
-                                placeholder="e.g. Openings, tactics, endgames..." required></textarea>
-
-                        </div>
-
-
-                        <!-- Availability -->
-
-                        <div class="mb-3">
-
-                            <label class="form-label">
-                                Availability
-                            </label>
-
-                            <input type="text" class="form-control" id="mentorAvailability"
-                                placeholder="Weekends, Evenings..." required>
-
-                        </div>
-
-
-                        <!-- Contact -->
-
-                        <div class="mb-3">
-
-                            <label class="form-label">
-                                Email
-                            </label>
-
-                            <input type="text" class="form-control" id="mentorContact" required>
-
-                        </div>
-
-
-                        <button type="submit" class="visit-btn">
-
-                            Create Mentor Profile
-
-                        </button>
-
-
-                    </form>
+                <div id="communityPosts" class="row g-4">
 
                 </div>
 
             </div>
 
-        </div>
-
-
-
-        <!-- ============================= -->
-        <!-- AVAILABLE MENTORS -->
-        <!-- ============================= -->
-
-        <hr class="my-5">
-
-
-        <h2 class="text-center mb-4" id="availableMentors">
-            🎓 Available Mentors
-        </h2>
-
-        <p class="text-center text-muted">
-            Browse mentors and find someone who can help you improve.
-        </p>
-
-
-        <div id="communityPosts" class="row g-4">
-
-        </div>
-
-    </div>
-
+        </section>
 
 </body>
-<hr></hr>
+<hr>
+</hr>
 <a href="https://www.at-eventsgroup.sg/?gad_source=5&gad_campaignid=18073057820&gclid=EAIaIQobChMI3-LL3riWlgMVl4lGBB2NWy72EAEYASAAEgL8qvD_BwE"
     target="_blank" rel="noopener noreferrer" class="fake-ad">
-    <div class="ad-label">ADVERTISEMENT</div> <img src="../Pictures/ad.png"
-        alt="Advertisement" class="ad-image">
+    <div class="ad-label">ADVERTISEMENT</div> <img src="../Pictures/ad.png" alt="Advertisement" class="ad-image">
 </a>
 <footer class="text-center py-4">
     <p class="text-muted mb-0">
