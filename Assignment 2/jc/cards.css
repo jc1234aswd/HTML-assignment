@@ -27,3 +27,71 @@
     display: flex;
     flex-direction: column;
 }
+
+/* ========================= */
+/* DARK MODE - JC SECTIONS */
+/* ========================= */
+
+body.dark-mode .bg-light {
+    background-color: var(--background) !important;
+    color: var(--text);
+}
+
+
+/* Hiking Basics */
+
+body.dark-mode #basics {
+    background-color: var(--background) !important;
+}
+
+body.dark-mode #basics h2,
+body.dark-mode #basics h4 {
+    color: var(--text);
+}
+
+body.dark-mode #basics p {
+    color: var(--muted-text);
+}
+
+
+/* Minecraft Community */
+
+body.dark-mode #community {
+    background-color: var(--background) !important;
+}
+
+body.dark-mode #community h2,
+body.dark-mode #community h3 {
+    color: var(--text);
+}
+
+body.dark-mode #community p,
+body.dark-mode #community li {
+    color: var(--muted-text);
+}
+
+/* ========================= */
+/* DARK MODE - FORMS */
+/* ========================= */
+
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+    background-color: var(--card-background);
+    color: var(--text);
+    border-color: var(--border);
+}
+
+body.dark-mode .form-control::placeholder {
+    color: var(--muted-text);
+}
+
+body.dark-mode .form-control:focus,
+body.dark-mode .form-select:focus {
+    background-color: var(--card-background);
+    color: var(--text);
+    border-color: var(--accent);
+}
+
+body.dark-mode .form-label {
+    color: var(--text);
+}
