@@ -9,6 +9,9 @@
     --text: #212529;
     --muted-text: #6c757d;
 
+    --accent: #ff7e5f;
+    --accent-hover: #feb47b;
+
     --shadow: 0 .5rem 1rem rgba(0, 0, 0, .2);
     --hover-shadow: 0 1rem 2rem rgba(0, 0, 0, .3);
 
@@ -31,6 +34,9 @@ body.dark-mode {
     --hover-background: #2c2c2c;
     --text: #f5f5f5;
     --muted-text: #b0b0b0;
+
+    --accent: #ff8a65;
+    --accent-hover: #ffab91;
 }
 
 body.dark-mode .text-muted {
