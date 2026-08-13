@@ -124,6 +124,174 @@ const cubes = [
         fun: 2,
         complexity: 5,
         coolness: 4
+    }, 
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6EGTdOjkrhK8K2tv9FN6v0xEa6U_8vXqraIp6T0UoqA&s=10",
+        name: "SengSo Crazy 2x2",
+        description: "The centers don't turn together with the other pieces, a little harder to do.",
+        fun: 2,
+        complexity: 3,
+        coolness: 3
+    }, 
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOcn4uhg3fmEwEfmX0nxTPrI_MCgnVEsYfFUoIg4pBpg&s",
+        name: "Barrel Cube",
+        description: "Also known as the 3x3 cylinder.",
+        fun: 2,
+        complexity: 2,
+        coolness: 3
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_M5iliOOqDPCJOtHh8BYFO7vuYmTeQILbjJgYeB6Qgg&s",
+        name: "Axis Cube",
+        description: "3x3 varient, tilted the mechanisms of the original in some crazy way and added a cube on top.",
+        fun: 2,
+        complexity: 2,
+        coolness: 3
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTX3wWJ80l5IbC-IMXFfmedMD5eKOK1gCIK9SWflBCTQ&s=10",
+        name: "Fisher Cube",
+        description: "3x3 varient, tilted the mechanism 45 degree, there might be a little parity.",
+        fun: 2,
+        complexity: 2,
+        coolness: 3
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShL-rHjXpjvXR6KToTVtSYFzFFFBTMkXsQy65WbswkEg&s",
+        name: "Windmill Cube",
+        description: "3x3 varient, also moved the mechanism, called a windmill as there is a pattern to make it look like a windmill.",
+        fun: 2,
+        complexity: 2,
+        coolness: 3
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_gwC2RVd5MVzFOM8antO4YS_DIu-8SRsZaWjUpNoO0Q&s=10",
+        name: "Twisted Cube",
+        description: "Twisted a cube, nothing much to say about this.",
+        fun: 2,
+        complexity: 2,
+        coolness: 3
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwPCfV0j_BHSrIzNc2ncKp8UPRzfPEuvKREjXPd2GvaA&s=10",
+        name: "Void Cube",
+        description: "Remove the center of a cube, now its hollow. This surprisingly has parity too.",
+        fun: 2,
+        complexity: 3,
+        coolness: 3
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPvX1e8H0vCLd3Hoc9oAtVzvqE0_Q-xjAnCEvRNrdQtA&s",
+        name: "Penrose Cube 3x3",
+        description: "Blended the faces of the cubes, so multiple pieces can belong in the same position. 3 colors now instead of 6.",
+        fun: 2,
+        complexity: 3,
+        coolness: 3
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt0HtdsJaRGRt4Nergfaj60aF_F4gVivFiKsSEQ5bJqo9TIxejpTjqju4&s=10",
+        name: "3x3 Gear Cube",
+        description: "You solve one side and the other side solves itself, pretty cool concept for cube.",
+        fun: 2,
+        complexity: 2,
+        coolness: 3
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgTYTi7z8kH-gwlPpsV0RRE0PCJWJTxhamQB6NqHnH0w&s=10",
+        name: "3x3 Gear Ball",
+        description: "3x3 gear cube but shaped like a ball.",
+        fun: 2,
+        complexity: 2,
+        coolness: 3
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5wOlBIwWCSq28f6Dj8ChIDrqrN8EqgAtUFqwROEGIxQ&s",
+        name: "Puppet 1",
+        description: "Internal mechanism is that of a 3x3, however, the large corners restrict proper solving techniques making it really difficult as there is little formula.",
+        fun: 1,
+        complexity: 5,
+        coolness: 5
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDppSHDbLic2XwabjA2Z4UlpFpctGBTSVovDHUVbu2Dw&s=10",
+        name: "Puppet 2",
+        description: "Similar to the puppet 1, having corners that restrict moves. Surprisingly is a little easier as it is less restrictive though still hard.",
+        fun: 1,
+        complexity: 5,
+        coolness: 5
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIUImBytZhWchkBogXhOh3rYhGBXvxuvacaKOBh620Lw&s=10",
+        name: "Meffert's Pocket cube",
+        description: "Also another bandaged cube variant, there is formulas for this tho but it is still hard.",
+        fun: 4,
+        complexity: 5,
+        coolness: 5
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq7UDyWsFNJgPyZwfxvZ4C1lXySL9eYxq8St8Xs0EYjw&s=10",
+        name: "Kilominx",
+        description: "Not a cube, but a dodecahedron. Solve is pretty simple.",
+        fun: 3,
+        complexity: 2,
+        coolness: 3
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiJv3HtUvTiT21ve4opF8i2sj-mR6eudsIdnQbQS1CDg&s",
+        name: "Megaminx",
+        description: "Another layer after the kilo, mega. Just a little bit harder.",
+        fun: 3,
+        complexity: 3,
+        coolness: 3
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzD16eizClDqxTot6zyGKr0R63KjMS8ivExmpd7ZzOYA&s",
+        name: "Pyraminx",
+        description: "Not a cube but a tetrahedron, its a lot simpler than regular cubes.",
+        fun: 3,
+        complexity: 1,
+        coolness: 2
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvohMXChwUeb1_w5__M13nHRuQF0wkqlInGX37qX28FA&s=10",
+        name: "Pyraminx Duo",
+        description: "Super duper simple, one of the simplest cube out there.",
+        fun: 3,
+        complexity: 1,
+        coolness: 2
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVxwEoPheLdkZgoEsnzEJUwvQAOil5N59OqlNim7wCfw&s=10",
+        name: "Rounded pyraminx",
+        description: "Might be a bit confusing as multiple pieces can fit in the same location.",
+        fun: 3,
+        complexity: 1,
+        coolness: 2
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1SShwVXDRWKGhw-mno4DobWbuVj9XQJeEhWK-xAo5zw&s=10",
+        name: "Mastermorphix",
+        description: "Looks like a pyraminx varient but is actually a 3x3 varient",
+        fun: 3,
+        complexity: 3,
+        coolness: 3
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREdo1G9eMAPjJ9Wb6Y7-mz_1GGWxY9g2tURteHBSLXhw&s=10",
+        name: "Square 1",
+        description: "This cube works with 180 degree turns, while turning the top and bottom faces. Really smooth and sexy algorithms.",
+        fun: 4,
+        complexity: 3,
+        coolness: 4
+    },
+    {
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg1UsM5d3_jkxINQSZUjtzVPt062MdASEwQ97ME_2CfA&s=10",
+        name: "Skewb",
+        description: "Solve uses the same algorithms as the pyraminx, algoritm is really easy and can solve this cube in a matter of seconds.",
+        fun: 4,
+        complexity: 2,
+        coolness: 3
     },
 ];
 
