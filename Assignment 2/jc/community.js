@@ -62,6 +62,21 @@ document.getElementById("mentorFormElement").addEventListener("submit", function
 
 });
 
+function showMentorForm() {
+
+    document.getElementById("mentorForm").style.display =
+        "block";
+
+}
+
+
+function hideMentorForm() {
+
+    document.getElementById("mentorForm").style.display =
+        "none";
+
+}
+
 
 // =================================
 // DISPLAY MENTORS
