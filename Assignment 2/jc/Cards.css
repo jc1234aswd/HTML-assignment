@@ -1,0 +1,134 @@
+/* ========================= */
+/* CARDS */
+/* ========================= */
+.card {
+    height: 100%;
+    border: 2px solid transparent;
+    overflow: hidden;
+    border-radius: var(--radius);
+    background: var(--card-background);
+    color: var(--text);
+    box-shadow: var(--shadow);
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        background .3s ease,
+        border-color .3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--hover-shadow);
+    background: var(--hover-background);
+    border-color: var(--accent);
+}
+
+.card .card-body {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card h2,
+.card h3,
+.card h4,
+.card h5 {
+    color: var(--text);
+}
+
+.card p {
+    color: var(--muted-text);
+}
+
+/* ========================= */
+/* BUTTON */
+/* ========================= */
+
+.btn {
+    display: inline-block;
+    margin-top: auto;
+    align-self: center;
+    width: 40%;
+    padding: 10px 24px;
+    border-radius: 50px;
+    background: var(--gradient);
+    color: white;
+    font-weight: bold;
+    letter-spacing: .5px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.btn:hover {
+    color: white;
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .2);
+}
+
+/* ========================= */
+/* AIDEN VISIT BUTTON */
+/* ========================= */
+.visit-btn {
+    display: inline-block;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 50px;
+    background: var(--gradient);
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, .15);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.visit-btn:hover {
+    color: white;
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .card {
+        width: 100%;
+    }
+
+    .card-body {
+        padding: 20px;
+    }
+}
+
+/* Make all hiking card images the same size */
+#basics .card-img-top {
+    height: 330px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Make all cards in the row equal height */
+#basics .card {
+    height: 100%;
+}
+
+/* Minecraft cards */
+.row.g-4 .card-img-top {
+    height: 250px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Make all cards in the row the same height */
+.row.g-4 .card {
+    height: 100%;
+}
+
+/* Keep the buttons aligned at the bottom */
+.row.g-4 .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Chess card images */
+.chess-card-img {
+    height: auto;
+    object-fit: contain;
+    width: 100%;
+}
