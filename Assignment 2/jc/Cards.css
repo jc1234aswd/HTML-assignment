@@ -127,7 +127,19 @@
 }
 
 /* Chess card images */
-.chess-card-img {
+.row.g-4 .chess-card-img {
+    height: auto;
+    object-fit: contain;
+    width: 100%;
+}
+
+.row.g-4 .opening-card-img {
+    height: auto;
+    object-fit: contain;
+    width: 100%;
+}
+
+.row.g-4 .endgame-card-img {
     height: auto;
     object-fit: contain;
     width: 100%;
