@@ -95,3 +95,15 @@ body.dark-mode .form-select:focus {
 body.dark-mode .form-label {
     color: var(--text);
 }
+.tempo-example {
+    padding: 1rem;
+    margin-top: 1rem;
+    border: 1px solid #dee2e6;
+    border-radius: 0.375rem;
+    background-color: #f8f9fa;
+}
+body.dark-mode .tempo-example {
+    background-color: var(--card-background);
+    color: var(--text);
+    border-color: var(--border);
+}
