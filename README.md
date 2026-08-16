@@ -5,4 +5,5 @@ Aiden:
   Created Index.html 
   Created Navbar and implemented darkmode
 Ji Cheung:
-  Created Ads
+  Created Ads 
+  Created Spinner
