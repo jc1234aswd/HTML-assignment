@@ -7,8 +7,10 @@
     <title>Chess endgame</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="../navbar.css">
-    <link rel="stylesheet" href="../Aiden/Style.css">
-    <link rel="stylesheet" href ="../ad.css">
+    <link rel="stylesheet" href="Styles.css">
+    <link rel="stylesheet" href="Cards.css">
+    <link rel="stylesheet" href="Darkmode.css">
+    <link rel="stylesheet" href="../ad.css">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
     <script src="../darkmode.js" defer></script>
     <script src="../loading.js" defer></script>
@@ -28,8 +30,8 @@
                     <a class="nav-link" href="../Index.html">Home</a>
                 </li>
                 <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="../Aiden/Aiden.html" role="button" data-bs-toggle="dropdown"
-                        aria-expanded="false">Aiden</a>
+                    <a class="nav-link dropdown-toggle" href="../Aiden/Aiden.html" role="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">Aiden</a>
                     <ul class="dropdown-menu">
                         <li><a class="dropdown-item" href="../Aiden/Cubing.html">Cubing</a></li>
                         <li><a class="dropdown-item" href="../Aiden/Music.html">Music</a></li>
@@ -74,344 +76,150 @@
         </div>
 
     </div>
-    
-<div class="container mt-3">
-    <a href="Chess.html" class="visit-btn btn-outline-dark">
-        ← Back to Chess
-    </a>
-</div>
 
-<div class="container mt-5">
+    <div class="container mt-3">
+        <a href="Chess.html" class="visit-btn btn-outline-dark">
+            ← Back to Chess
+        </a>
+    </div>
 
-    <!-- ================================= -->
-    <!-- PAGE HEADING -->
-    <!-- ================================= -->
+    <div class="container mt-5">
 
-    <h1 class="text-center">♚ Chess Endgames</h1>
+        <!-- ================================= -->
+        <!-- PAGE HEADING -->
+        <!-- ================================= -->
 
-    <p class="text-center text-muted mb-5">
-        Learn the techniques needed to turn an advantage into a win.
-    </p>
+        <h1 class="text-center">♚ Chess Endgames</h1>
 
-
-    <!-- ================================= -->
-    <!-- 1. KING AND PAWN ENDGAMES -->
-    <!-- ================================= -->
-
-    <section class="mb-5">
-
-        <h2 class="text-center mb-4">
-            1. King & Pawn Endgames
-        </h2>
-
-
-        <div class="card shadow-sm">
-
-            <div class="row g-0">
-
-                <!-- Placeholder Image -->
-
-                <div class="col-md-5">
-
-                    <img src="../Pictures/JC/Active king.png"
-                         class="img-fluid rounded-start w-100"
-                         alt="King and pawn endgame">
-
-                </div>
-
-
-                <!-- Content -->
-
-                <div class="col-md-7">
-
-                    <div class="card-body">
-
-                        <h3>👑 King Activity</h3>
-
-                        <p>
-                            Unlike the opening and middlegame, the king becomes
-                            a very important piece during the endgame.
-                        </p>
-
-                        <p>
-                            An active king can help protect your pawns,
-                            attack enemy pawns, and support promotion.
-                        </p>
-                        
-                        <div class="example">
-
-                            <p>
-                                When only a few pieces remain, moving
-                                your king towards the centre can often
-                                be more useful than keeping it on the edge.
-                                <br></br>
-                                In the example position, the white king blocks the black king while going for black's pawns.
-                            </p>
-
-                            <p class="mb-0">
-                                <strong>Key idea:</strong>
-                                In many endgames, an active king is
-                                a strong king.
-                            </p>
-                            
-                        </div>
-                    
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <!-- Promotion and Opposition -->
-
-        <div class="row g-4 mt-1">
-
-
-            <!-- Promotion -->
-
-            <div class="col-md-6">
-
-                <div class="card h-100 shadow-sm">
-
-                    <div class="card-body">
-
-                        <h3>♟️ Pawn Promotion</h3>
-
-                        <p>
-                            The goal of many pawn endgames is to move a pawn
-                            to the opposite side of the board and promote it.
-                        </p>
-
-                        <p>
-                            However, getting a pawn to the final rank does
-                            not always guarantee a win.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- Opposition -->
-
-            <div class="col-md-6">
-
-                <div class="card h-100 shadow-sm">
-
-                    <div class="card-body">
-
-                        <h3>⚔️ Opposition</h3>
-
-                        <p>
-                            Opposition occurs when the two kings face each
-                            other with an odd number of squares between them.
-                        </p>
-
-                        <p>
-                            Understanding opposition can help your king
-                            reach important squares.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- ================================= -->
-    <!-- 2. CHECKMATE PATTERNS -->
-    <!-- ================================= -->
-
-    <section class="mb-5">
-
-        <h2 class="text-center mb-4">
-            2. Checkmate Patterns
-        </h2>
-
-        <p class="text-center text-muted mb-4">
-            Recognising common checkmate patterns can help you
-            finish winning positions.
+        <p class="text-center text-muted mb-5">
+            Learn the techniques needed to turn an advantage into a win.
         </p>
 
 
-        <div class="row g-4">
+        <!-- ================================= -->
+        <!-- 1. KING AND PAWN ENDGAMES -->
+        <!-- ================================= -->
+
+        <section class="mb-5">
+
+            <h2 class="text-center mb-4">
+                1. King & Pawn Endgames
+            </h2>
 
 
-            <!-- Back Rank Mate -->
+            <div class="card shadow-sm">
 
-            <div class="col-md-4">
+                <div class="row g-0">
 
-                <div class="card h-100 shadow-sm">
+                    <!-- Placeholder Image -->
 
-                    <img src="../Pictures/JC/Back rank.png"
-                         class="card-img-top"
-                         alt="Back rank checkmate">
+                    <div class="col-md-5">
 
-                    <div class="card-body d-flex flex-column">
-
-                        <h4 class="card-title">
-                            ♜ Back Rank Mate
-                        </h4>
-
-                        <p class="card-text">
-                            A king trapped behind its own pawns can sometimes
-                            be checkmated by a rook or queen.
-                        </p>
-
-                        <a href="https://www.chess.com/terms/back-rank-mate-chess" target = "_blank" class="visit-btn btn-primary mt-auto">
-                            Learn More
-                        </a>
+                        <img src="../Pictures/JC/Active king.png" class="img-fluid rounded-start w-100"
+                            alt="King and pawn endgame">
 
                     </div>
 
-                </div>
 
-            </div>
+                    <!-- Content -->
 
+                    <div class="col-md-7">
 
-            <!-- Queen and King -->
+                        <div class="card-body">
 
-            <div class="col-md-4">
-
-                <div class="card h-100 shadow-sm">
-
-                    <img src="../Pictures/JC/Queen Checkmate.png"
-                         class="card-img-top"
-                         alt="Queen and king checkmate">
-
-                    <div class="card-body d-flex flex-column">
-
-                        <h4 class="card-title">
-                            👑 Queen + King
-                        </h4>
-
-                        <p class="card-text">
-                            Learn how to use your queen and king together
-                            to force the enemy king towards the edge.
-                        </p>
-
-                        <a href="https://www.chess.com/terms/chess-checkmate-king-queen" target = "_blank" class="visit-btn btn-success mt-auto">
-                            Learn More
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- Rook and King -->
-
-            <div class="col-md-4">
-
-                <div class="card h-100 shadow-sm">
-
-                    <img src="../Pictures/JC/Rook checkmate.png"
-                         class="card-img-top"
-                         alt="Rook and king checkmate">
-
-                    <div class="card-body d-flex flex-column">
-
-                        <h4 class="card-title">
-                            ♜ Rook + King
-                        </h4>
-
-                        <p class="card-text">
-                            Learn how to use a rook and king together
-                            to restrict and eventually checkmate the enemy king.
-                        </p>
-
-                        <a href="https://www.chess.com/terms/chess-rook-king-checkmate" target = "_blank" class="visit-btn btn-danger mt-auto">
-                            Learn More
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-        </div>
-
-    </section>
-
-
-
-    <!-- ================================= -->
-    <!-- 3. ROOK ENDGAMES -->
-    <!-- ================================= -->
-
-    <section class="mb-5">
-
-        <h2 class="text-center mb-4">
-            3. Rook Endgames
-        </h2>
-
-
-        <div class="card shadow-sm mb-4">
-
-            <div class="row g-0">
-
-                <!-- Placeholder Image -->
-
-                <div class="col-md-5">
-
-                    <img src="../Pictures/JC/Active rook.png"
-                         class="img-fluid rounded-start w-100"
-                         alt="Rook endgame">
-
-                </div>
-
-
-                <!-- Content -->
-
-                <div class="col-md-7">
-
-                    <div class="card-body">
-
-                        <h3>♜ Active Rooks</h3>
-
-                        <p>
-                            In rook endgames, keeping your rook active is
-                            often more important than simply protecting pawns.
-                        </p>
-
-                        <p>
-                            An active rook can attack enemy pawns, support
-                            your own pawns, and restrict the enemy king.
-                        </p>
-
-
-                        <div class="example">
-
+                            <h3>👑 King Activity</h3>
 
                             <p>
-                                Instead of passively defending a pawn,
-                                look for opportunities to place your
-                                rook behind a passed pawn or attack
-                                your opponent's pawns.
+                                Unlike the opening and middlegame, the king becomes
+                                a very important piece during the endgame.
                             </p>
 
-                            <p class="mb-0">
-                                <strong>Key idea:</strong>
-                                Keep your rook active whenever possible.
+                            <p>
+                                An active king can help protect your pawns,
+                                attack enemy pawns, and support promotion.
+                            </p>
+
+                            <div class="example">
+
+                                <p>
+                                    When only a few pieces remain, moving
+                                    your king towards the centre can often
+                                    be more useful than keeping it on the edge.
+                                    <br></br>
+                                    In the example position, the white king blocks the black king while going for
+                                    black's pawns.
+                                </p>
+
+                                <p class="mb-0">
+                                    <strong>Key idea:</strong>
+                                    In many endgames, an active king is
+                                    a strong king.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Promotion and Opposition -->
+
+            <div class="row g-4 mt-1">
+
+
+                <!-- Promotion -->
+
+                <div class="col-md-6">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <div class="card-body">
+
+                            <h3>♟️ Pawn Promotion</h3>
+
+                            <p>
+                                The goal of many pawn endgames is to move a pawn
+                                to the opposite side of the board and promote it.
+                            </p>
+
+                            <p>
+                                However, getting a pawn to the final rank does
+                                not always guarantee a win.
                             </p>
 
                         </div>
 
+                    </div>
+
+                </div>
+
+
+                <!-- Opposition -->
+
+                <div class="col-md-6">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <div class="card-body">
+
+                            <h3>⚔️ Opposition</h3>
+
+                            <p>
+                                Opposition occurs when the two kings face each
+                                other with an odd number of squares between them.
+                            </p>
+
+                            <p>
+                                Understanding opposition can help your king
+                                reach important squares.
+                            </p>
+
+                        </div>
 
                     </div>
 
@@ -419,33 +227,194 @@
 
             </div>
 
-        </div>
+        </section>
 
 
-        <!-- Rook Endgame Concepts -->
 
-        <div class="row g-4">
+        <!-- ================================= -->
+        <!-- 2. CHECKMATE PATTERNS -->
+        <!-- ================================= -->
+
+        <section class="mb-5">
+
+            <h2 class="text-center mb-4">
+                2. Checkmate Patterns
+            </h2>
+
+            <p class="text-center text-muted mb-4">
+                Recognising common checkmate patterns can help you
+                finish winning positions.
+            </p>
 
 
-            <!-- Passed Pawns -->
+            <div class="row g-4">
 
-            <div class="col-md-6">
 
-                <div class="card h-100 shadow-sm">
+                <!-- Back Rank Mate -->
 
-                    <div class="card-body">
+                <div class="col-md-4">
 
-                        <h3>♟️ Passed Pawns</h3>
+                    <div class="card h-100 shadow-sm">
 
-                        <p>
-                            A passed pawn has no opposing pawn in front of it
-                            or on an adjacent file that can stop its progress.
-                        </p>
+                        <img src="../Pictures/JC/Back rank.png" class="card-img-top endgame-card-img"
+                            alt="Back rank checkmate">
 
-                        <p>
-                            Passed pawns can become a major threat because
-                            they can eventually promote.
-                        </p>
+                        <div class="card-body d-flex flex-column">
+
+                            <h4 class="card-title">
+                                ♜ Back Rank Mate
+                            </h4>
+
+                            <p class="card-text">
+                                A king trapped behind its own pawns can sometimes
+                                be checkmated by a rook or queen.
+                            </p>
+
+                            <a href="https://www.chess.com/terms/back-rank-mate-chess" target="_blank"
+                                class="visit-btn btn-primary mt-auto">
+                                Learn More
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Queen and King -->
+
+                <div class="col-md-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="../Pictures/JC/Queen Checkmate.png" class="card-img-top endgame-card-img"
+                            alt="Queen and king checkmate">
+
+                        <div class="card-body d-flex flex-column">
+
+                            <h4 class="card-title">
+                                👑 Queen + King
+                            </h4>
+
+                            <p class="card-text">
+                                Learn how to use your queen and king together
+                                to force the enemy king towards the edge.
+                            </p>
+
+                            <a href="https://www.chess.com/terms/chess-checkmate-king-queen" target="_blank"
+                                class="visit-btn btn-success mt-auto">
+                                Learn More
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Rook and King -->
+
+                <div class="col-md-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <img src="../Pictures/JC/Rook checkmate.png" class="card-img-top endgame-card-img"
+                            alt="Rook and king checkmate">
+
+                        <div class="card-body d-flex flex-column">
+
+                            <h4 class="card-title">
+                                ♜ Rook + King
+                            </h4>
+
+                            <p class="card-text">
+                                Learn how to use a rook and king together
+                                to restrict and eventually checkmate the enemy king.
+                            </p>
+
+                            <a href="https://www.chess.com/terms/chess-rook-king-checkmate" target="_blank"
+                                class="visit-btn btn-danger mt-auto">
+                                Learn More
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================================= -->
+        <!-- 3. ROOK ENDGAMES -->
+        <!-- ================================= -->
+
+        <section class="mb-5">
+
+            <h2 class="text-center mb-4">
+                3. Rook Endgames
+            </h2>
+
+
+            <div class="card shadow-sm mb-4">
+
+                <div class="row g-0">
+
+                    <!-- Placeholder Image -->
+
+                    <div class="col-md-5">
+
+                        <img src="../Pictures/JC/Active rook.png" class="img-fluid rounded-start w-100"
+                            alt="Rook endgame">
+
+                    </div>
+
+
+                    <!-- Content -->
+
+                    <div class="col-md-7">
+
+                        <div class="card-body">
+
+                            <h3>♜ Active Rooks</h3>
+
+                            <p>
+                                In rook endgames, keeping your rook active is
+                                often more important than simply protecting pawns.
+                            </p>
+
+                            <p>
+                                An active rook can attack enemy pawns, support
+                                your own pawns, and restrict the enemy king.
+                            </p>
+
+
+                            <div class="example">
+
+
+                                <p>
+                                    Instead of passively defending a pawn,
+                                    look for opportunities to place your
+                                    rook behind a passed pawn or attack
+                                    your opponent's pawns.
+                                </p>
+
+                                <p class="mb-0">
+                                    <strong>Key idea:</strong>
+                                    Keep your rook active whenever possible.
+                                </p>
+
+                            </div>
+
+
+                        </div>
 
                     </div>
 
@@ -454,49 +423,80 @@
             </div>
 
 
-            <!-- King and Rook -->
+            <!-- Rook Endgame Concepts -->
 
-            <div class="col-md-6">
+            <div class="row g-4">
 
-                <div class="card h-100 shadow-sm">
 
-                    <div class="card-body">
+                <!-- Passed Pawns -->
 
-                        <h3>👑 King + Rook Coordination</h3>
+                <div class="col-md-6">
 
-                        <p>
-                            Your king and rook should work together to support
-                            your pawns and restrict the enemy king.
-                        </p>
+                    <div class="card h-100 shadow-sm">
 
-                        <p>
-                            Good coordination can turn a small advantage
-                            into a winning position.
-                        </p>
+                        <div class="card-body">
+
+                            <h3>♟️ Passed Pawns</h3>
+
+                            <p>
+                                A passed pawn has no opposing pawn in front of it
+                                or on an adjacent file that can stop its progress.
+                            </p>
+
+                            <p>
+                                Passed pawns can become a major threat because
+                                they can eventually promote.
+                            </p>
+
+                        </div>
 
                     </div>
 
                 </div>
 
+
+                <!-- King and Rook -->
+
+                <div class="col-md-6">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <div class="card-body">
+
+                            <h3>👑 King + Rook Coordination</h3>
+
+                            <p>
+                                Your king and rook should work together to support
+                                your pawns and restrict the enemy king.
+                            </p>
+
+                            <p>
+                                Good coordination can turn a small advantage
+                                into a winning position.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
             </div>
 
-
-        </div>
-
-    </section>
+        </section>
 
 
 </body>
 
 <a href="https://www.at-eventsgroup.sg/?gad_source=5&gad_campaignid=18073057820&gclid=EAIaIQobChMI3-LL3riWlgMVl4lGBB2NWy72EAEYASAAEgL8qvD_BwE"
     target="_blank" rel="noopener noreferrer" class="fake-ad">
-    <div class="ad-label">ADVERTISEMENT</div> <img src="../Pictures/ad.png"
-        alt="Advertisement" class="ad-image">
+    <div class="ad-label">ADVERTISEMENT</div> <img src="../Pictures/ad.png" alt="Advertisement" class="ad-image">
 </a>
 <footer class="text-center py-4">
-<p class="text-muted mb-0">
+    <p class="text-muted mb-0">
         © 2026 Assignment 2 | Hobbies
-</p>
+    </p>
 </footer>
 
 </html>
